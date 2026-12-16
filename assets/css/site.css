@@ -148,6 +148,11 @@ body.nav-open { overflow: hidden; }
 .breadcrumbs a { color: var(--muted); text-decoration: none; }
 .breadcrumbs a:hover { color: var(--ink); }
 
+figure.media, figure.page-hero-image { margin: 0; }
+.photo-credit { font-size: .74rem; color: var(--muted); margin: 8px 0 0; }
+.photo-credit a { color: var(--muted); }
+.page-hero-image { margin-top: clamp(36px, 6vw, 64px); }
+
 /* Grids */
 .grid { display: grid; gap: 18px; }
 .split { display: grid; gap: clamp(36px, 6vw, 96px); align-items: center; }

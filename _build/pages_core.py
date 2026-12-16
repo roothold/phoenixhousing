@@ -93,7 +93,7 @@ def home(metrics):
 
 <section class="section paper-2">
   <div class="wrap split">
-    <div class="media reveal"><img src="/assets/img/portrait-sunlight.jpg" alt="An older man in warm outdoor light, looking toward the camera" width="1800" height="964" loading="lazy" style="object-position:72% 30%"></div>
+    <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"><p class="photo-credit">Image by <a href="https://www.magnific.com/author/magnific" rel="nofollow noopener" target="_blank">magnific</a> on Magnific</p></figure>
     <div class="reveal">
       <span class="eyebrow">Who we welcome</span>
       <h2>Our door is open to anyone ready to rebuild.</h2>
@@ -223,7 +223,7 @@ def program():
 
 <section class="section">
   <div class="wrap split reverse">
-    <div class="media wide reveal"><img src="/assets/img/peer-support.jpg" alt="Two men in relaxed conversation in a bright room" width="1800" height="675" loading="lazy" style="aspect-ratio:4/3;object-position:50% 35%"></div>
+    <figure class="media reveal"><img src="/assets/img/peer-conversation.jpg" alt="A man and a woman in relaxed, friendly conversation in armchairs" width="1200" height="1800" loading="lazy" style="object-position:50% 40%"><p class="photo-credit">Image by <a href="https://www.magnific.com/author/magnific" rel="nofollow noopener" target="_blank">magnific</a> on Magnific</p></figure>
     <div class="reveal">
       <span class="eyebrow">Peer support</span>
       <h2>Walking alongside, not ahead.</h2>
