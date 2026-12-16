@@ -165,7 +165,7 @@ def program():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <h1>A steady path from crisis to independence.</h1>
+    <h1>From crisis to independence, in five stages.</h1>
     <p class="lead">Housing, peer support and a path that eases as you grow.</p>
     <div class="page-hero-image reveal"><img src="/assets/img/sunrise-redrock.jpg" alt="Morning sun rising over the red rock mountains outside Las Vegas" width="1800" height="1200" fetchpriority="high"></div>
   </div>
@@ -175,7 +175,7 @@ def program():
   <div class="wrap">
     <div class="section-head reveal">
       <h2>Housing, peer support and clinical care are different things.</h2>
-      <p class="lead">We think you deserve to know exactly who is providing what. Here is how the pieces fit together.</p>
+      <p class="lead">Here is who provides each part.</p>
     </div>
     {SERVICES}
     <div class="notice reveal" style="margin-top:24px">{INFO}<p>Housing and peer support are not a substitute for medical or mental health treatment. If you need urgent care, call or text <a href="tel:988">988</a>, or call <a href="tel:911">911</a> in an emergency.</p></div>
@@ -186,7 +186,7 @@ def program():
   <div class="wrap split">
     <div class="reveal">
       <h2>Why the program has stages.</h2>
-      <p class="lead">Moving straight from crisis to full independence rarely works. The program has five stages, each matched to a person's level of need. As residents progress, structured support is reduced by about 20% per stage.</p>
+      <p class="lead">The program has five stages, each matched to a person's level of need. As residents progress, structured support is reduced by about 20% per stage.</p>
       <ul class="check">
         <li>An individual conversation determines where each person starts</li>
         <li>Support steps down as confidence and capability grow</li>
@@ -205,8 +205,8 @@ def program():
       <li class="reveal"><span class="n">01</span><div><h3>Stabilize</h3><p><strong>Full support.</strong> Rest, safety and a predictable daily rhythm in a secure home. The focus is on settling in and connecting with care, benefits and services.</p></div></li>
       <li class="reveal"><span class="n">02</span><div><h3>Rebuild</h3><p><strong>80% support.</strong> With stability in place, residents set personal goals and build routines around health, recovery, finances, relationships and purpose, with a peer beside them.</p></div></li>
       <li class="reveal"><span class="n">03</span><div><h3>Grow</h3><p><strong>60% support.</strong> Residents take on more of daily life: their own schedule, household responsibilities and commitments in the community. Guidance shifts from directing to coaching.</p></div></li>
-      <li class="reveal"><span class="n">04</span><div><h3>Transition</h3><p><strong>40% support.</strong> Preparing for independent living becomes the priority: income, budgeting, a housing plan and the support network that carries forward.</p></div></li>
-      <li class="reveal"><span class="n">05</span><div><h3>Thrive</h3><p><strong>20% support.</strong> Residents live independently with a light touch of ongoing connection, so no one takes the last step alone.</p></div></li>
+      <li class="reveal"><span class="n">04</span><div><h3>Transition</h3><p><strong>40% support.</strong> Preparing for independent living becomes the priority: income, budgeting, a housing plan and and the people and services they will rely on after leaving.</p></div></li>
+      <li class="reveal"><span class="n">05</span><div><h3>Thrive</h3><p><strong>20% support.</strong> Residents live independently and stay in touch with the program.</p></div></li>
     </ol>
   </div>
 </section>
@@ -215,10 +215,10 @@ def program():
   <div class="wrap split reverse">
     <figure class="media reveal"><img src="/assets/img/peer-conversation.jpg" alt="A man and a woman in relaxed, friendly conversation in armchairs" width="1200" height="1800" loading="lazy" style="object-position:50% 40%"></figure>
     <div class="reveal">
-      <h2>Peers who have walked this road.</h2>
+      <h2>Peer support.</h2>
       <p class="lead">Peer support staff bring lived experience of recovery and rebuilding. They are mentors and guides; clinical care comes from licensed professionals.</p>
       <ul class="check">
-        <li>Steady encouragement and someone who understands</li>
+        <li>Encouragement from someone who has been there</li>
         <li>Help setting goals and building daily routines</li>
         <li>Practical help with benefits, appointments and paperwork</li>
         <li>Transportation planning across the Las Vegas valley</li>
@@ -255,19 +255,19 @@ def housing():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <h1>A home to steady yourself.</h1>
-    <p class="lead">A clean, secure, furnished residence in North Las Vegas.</p>
+    <h1>A furnished home in North Las Vegas.</h1>
+    <p class="lead">Clean and secure, with daily meals and peer support.</p>
     <div class="page-hero-image reveal"><img src="/assets/img/apartment-furnished.jpg" alt="A bright, furnished living area with a sofa and open kitchen" width="1800" height="1200" fetchpriority="high"></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head reveal"><h2>A calm, well-kept home.</h2><p class="lead">We hold our residence to a high standard because the quality of a home shapes the quality of a fresh start.</p></div>
+    <div class="section-head reveal"><h2>A calm, well-kept home.</h2></div>
     <div class="grid three">
       <figure class="card reveal" style="padding:0;overflow:hidden;margin:0"><img src="/assets/img/living-room-1.jpg" alt="A bright living room with a soft sofa" width="1800" height="1013" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption style="padding:24px 26px 28px"><h3>Shared living spaces</h3><p>Room to connect with others, or simply to sit somewhere peaceful.</p></figcaption></figure>
-      <figure class="card reveal" style="padding:0;overflow:hidden;margin:0"><img src="/assets/img/living-room-2.jpg" alt="An apartment living area beside a kitchen" width="1800" height="1200" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption style="padding:24px 26px 28px"><h3>Daily meals</h3><p>Meals are provided each day, so residents can focus on what comes next.</p></figcaption></figure>
-      <figure class="card reveal" style="padding:0;overflow:hidden;margin:0"><img src="/assets/img/living-room-3.jpg" alt="A calm, modern living room" width="1800" height="1350" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption style="padding:24px 26px 28px"><h3>Quiet space</h3><p>Space to rest, reflect and focus on the next step.</p></figcaption></figure>
+      <figure class="card reveal" style="padding:0;overflow:hidden;margin:0"><img src="/assets/img/living-room-2.jpg" alt="An apartment living area beside a kitchen" width="1800" height="1200" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption style="padding:24px 26px 28px"><h3>Daily meals</h3><p>Meals are provided every day.</p></figcaption></figure>
+      <figure class="card reveal" style="padding:0;overflow:hidden;margin:0"><img src="/assets/img/living-room-3.jpg" alt="A calm, modern living room" width="1800" height="1350" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption style="padding:24px 26px 28px"><h3>Quiet space</h3><p>A place to rest.</p></figcaption></figure>
     </div>
     <p class="small" style="margin-top:16px">Photos are representative of the living environment.</p>
   </div>
@@ -288,7 +288,7 @@ def housing():
       </ul>
     </div>
     <div class="reveal">
-      <h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">A shared home works when everyone feels safe.</h2>
+      <h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">House expectations.</h2>
       <p>The residence is substance-free. Shared expectations around respect, safety and taking part in your own plan keep the house calm for everyone, and are talked through openly before move-in.</p>
       <div class="info-box" id="facility">
         <h3 style="font-size:1.25rem">Facility information</h3>
@@ -305,7 +305,7 @@ def housing():
   <div class="wrap split top">
     <div class="reveal">
       <h2>Let's find out if we're a fit.</h2>
-      <p class="lead">Whether you're asking for yourself, someone you love or a client, this is a good place to start. Tell us a little about the situation and our intake team will follow up.</p>
+      <p class="lead">You can ask for yourself, for someone you love or for a client. Tell us a little about the situation and our intake team will follow up.</p>
       <p>Reaching out doesn't commit you to anything. If you'd rather talk first, <a href="/schedule">request a confidential call</a>.</p>
     </div>
     <div class="reveal">{housing_form}</div>
@@ -329,8 +329,8 @@ def about():
     <div class="media reveal"><img src="/assets/img/group-session.jpg" alt="People sitting together in conversation in a sunlit room" width="1200" height="1796" loading="lazy"></div>
     <div class="reveal">
       <h2>Why we chose the phoenix.</h2>
-      <p class="lead">The phoenix rises from what came before. That's how we see every person who comes through our door, whatever brought them here.</p>
-      <p>Phoenix Housing Group runs The Phoenix Program in North Las Vegas. Our work began with a focus on veterans, and veterans remain at the heart of who we serve. The need we saw was wider: people in recovery, people living with mental health conditions, people who had lost their housing, and families with nowhere steady to turn.</p>
+      <p class="lead">The name comes from the phoenix, the bird that rises again.</p>
+      <p>Phoenix Housing Group runs The Phoenix Program in North Las Vegas. Our work began with a focus on veterans, and veterans remain at the heart of who we serve. The need we saw was wider: people in recovery, people living with mental health conditions, people who had lost their housing, and families with nowhere stable to turn.</p>
       <p>So we opened our door to any adult ready to rebuild. We offer a safe place to live, a daily structure, peers who understand, and help reaching the care and resources each person needs.</p>
     </div>
   </div>
@@ -340,12 +340,12 @@ def about():
   <div class="wrap">
     <div class="section-head reveal"><h2>Our values.</h2></div>
     <div class="grid three">
-      <div class="card reveal"><h3>Dignity</h3><p>Every person is treated as capable, worthy and more than their hardest season.</p></div>
-      <div class="card reveal"><h3>Safety</h3><p>A calm, secure home comes first, because healing needs somewhere steady to happen.</p></div>
+      <div class="card reveal"><h3>Dignity</h3><p>We treat every person as capable and worthy of respect.</p></div>
+      <div class="card reveal"><h3>Safety</h3><p>A calm, secure home comes first.</p></div>
       <div class="card reveal"><h3>Honesty</h3><p>We say clearly what we do and don't do, and we only report results we can stand behind.</p></div>
-      <div class="card reveal"><h3>Lived experience</h3><p>People who have walked this road help others find their way along it.</p></div>
-      <div class="card reveal"><h3>Partnership</h3><p>No single organization can do this alone. We work openly with providers, agencies and communities.</p></div>
-      <div class="card reveal"><h3>Independence</h3><p>Success means a person no longer needs us, and leaves with the skills and support to thrive.</p></div>
+      <div class="card reveal"><h3>Lived experience</h3><p>Staff with lived experience of recovery support residents through theirs.</p></div>
+      <div class="card reveal"><h3>Partnership</h3><p>We work openly with providers, agencies and community groups.</p></div>
+      <div class="card reveal"><h3>Independence</h3><p>Success means a resident leaves able to live on their own.</p></div>
     </div>
   </div>
 </section>
@@ -354,7 +354,7 @@ def about():
   <div class="wrap split">
     <div class="reveal">
       <h2>How we talk about people.</h2>
-      <p class="lead">We use person-first, respectful language. We say "a person in recovery," not labels that define someone by a diagnosis or a hard chapter.</p>
+      <p class="lead">We use person-first, respectful language. We say "a person in recovery," not labels that define someone by a diagnosis.</p>
       <p>We don't use fear or shame to tell our story, and we don't share anyone's story without their informed consent.</p>
     </div>
     <div class="reveal">

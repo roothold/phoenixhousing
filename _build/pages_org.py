@@ -38,7 +38,7 @@ def impact(metrics):
   <div class="wrap split top">
     <div class="reveal">
       <h2>Our rules for every figure.</h2>
-      <p class="lead">Trust is built on accuracy. These rules apply to every figure on this page.</p>
+      <p class="lead">These rules apply to every figure on this page.</p>
     </div>
     <div class="reveal">
       <ul class="check">
@@ -102,7 +102,7 @@ def governance():
     <div class="reveal">
       <h2>How we're organized.</h2>
       <p>Phoenix Housing Group operates The Phoenix Program from its residence in North Las Vegas, Nevada. The Phoenix Program is powered by Morton Property Group, LLC.</p>
-      <p>Our services fall into three distinct categories. Phoenix provides <strong>housing</strong> and <strong>peer support</strong>. <strong>Licensed clinical care</strong> is provided by licensed professionals, who are responsible for the care they deliver. <a href="/program#services">See how the pieces fit together.</a></p>
+      <p>Our services fall into three categories. Phoenix provides <strong>housing</strong> and <strong>peer support</strong>. <strong>Licensed clinical care</strong> is provided by licensed professionals, who are responsible for the care they deliver. <a href="/program#services">See how the pieces fit together.</a></p>
       <p>We are not accepting public donations at this time.</p>
     </div>
   </div>
@@ -111,7 +111,7 @@ def governance():
 <section class="section" id="safeguarding">
   <div class="wrap split top">
     <div class="reveal">
-      <h2>Safety and dignity, protected.</h2>
+      <h2>Resident safeguarding.</h2>
       <p class="lead">Every resident has the right to be safe, to be treated with respect and to be heard.</p>
       <p>Our full safeguarding and grievance policy is in preparation and will be published below. In the meantime, anyone can raise a concern.</p>
     </div>
@@ -156,10 +156,10 @@ AUDIENCES = [
      ["Early conversations about program and capacity funding", "Shared outcome measures built on verified data", "Full transparency on structure and governance"],
      "/contact?topic=philanthropy", "Talk with us"),
     ("artists", "Artists, creators and advocates", "Voices who can help change how people think about recovery, housing and second chances.",
-     ["Awareness campaigns and storytelling, with consent", "Events and community moments", "Collaboration agreed in writing before anything is announced"],
+     ["Awareness campaigns and storytelling, with consent", "Events", "Collaboration agreed in writing before anything is announced"],
      "/contact?topic=partnership", "Start a conversation"),
     ("community", "Community and faith organizations", "Congregations, recovery communities, colleges, mutual-aid groups and neighborhood organizations.",
-     ["Mentoring, welcome and belonging for residents", "Shared resources and referrals", "Volunteer opportunities as we build them"],
+     ["Mentoring and a warm welcome for residents", "Shared resources and referrals", "Volunteer opportunities as we build them"],
      "/community", "Get involved"),
 ]
 
@@ -187,7 +187,7 @@ def partnerships():
 <section class="page-hero">
   <div class="wrap">
     <h1>Partner with Phoenix.</h1>
-    <p class="lead">Lasting change takes many hands, working openly and in writing.</p>
+    <p class="lead">We work with providers, agencies, funders, companies, artists and community groups, with every agreement in writing.</p>
     <div class="page-hero-image reveal"><img src="/assets/img/nevada-mountains.jpg" alt="A road leading toward Nevada mountains under a pink evening sky" width="1800" height="1200" fetchpriority="high"></div>
   </div>
 </section>
@@ -232,7 +232,7 @@ def community():
 <section class="page-hero">
   <div class="wrap">
     <h1>Being a good neighbor.</h1>
-    <p class="lead">A fresh start happens in a community.</p>
+    <p class="lead">For neighbors, local groups and anyone who wants to help.</p>
     <figure class="page-hero-image reveal"><img src="/assets/img/coffee-conversation.jpg" alt="A woman and a man share a laugh over coffee on a sofa at home" width="1800" height="1218" fetchpriority="high" style="object-position:50% 30%"></figure>
   </div>
 </section>
@@ -258,7 +258,7 @@ def community():
   <div class="wrap">
     <div class="section-head reveal"><h2>Ways to help.</h2></div>
     <div class="grid two">
-      <a class="card reveal" href="/partnerships#referrals"><h3>Refer someone</h3><p>Know someone who needs a steady place to rebuild? Point them our way, or reach out on their behalf.</p><span class="link-arrow">How referrals work {ARROW}</span></a>
+      <a class="card reveal" href="/partnerships#referrals"><h3>Refer someone</h3><p>Know someone who needs a safe place to live? Point them our way, or reach out on their behalf.</p><span class="link-arrow">How referrals work {ARROW}</span></a>
       <a class="card reveal" href="/partnerships#community"><h3>Partner as an organization</h3><p>Congregations, recovery groups, colleges and neighborhood groups can offer mentoring, welcome and resources.</p><span class="link-arrow">Community partnerships {ARROW}</span></a>
       <a class="card reveal" href="/contact?topic=volunteer"><h3>Offer your time or skills</h3><p>We're building volunteer opportunities. Tell us how you'd like to help and we'll keep you in mind.</p><span class="link-arrow">Share your interest {ARROW}</span></a>
       <a class="card reveal" href="#newsletter"><h3>Stay informed</h3><p>Sign up for occasional updates on the program, openings and ways to get involved.</p><span class="link-arrow">Sign up below {ARROW}</span></a>
@@ -270,7 +270,7 @@ def community():
 
 FAQ = [
     ("For people looking for housing", [
-        ("Who is The Phoenix Program for?", "Adults who need a safe, steady place to rebuild: people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are about to, veterans and their families, and anyone who feels stuck and is ready for a fresh start. You don't need to have everything figured out."),
+        ("Who is The Phoenix Program for?", "Adults who need a safe, stable place to rebuild: people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are about to, veterans and their families, and anyone who feels stuck and is ready for a fresh start. You don't need to have everything figured out."),
         ("Do I have to be a veteran?", "No. Our work began with a focus on veterans, and veterans remain at the heart of who we serve, but our door is open to any adult ready to rebuild."),
         ("How do I get started?", 'Fill in the short <a href="/intake">intake form</a> or <a href="/schedule">request a confidential call</a> at a time that suits you. Reaching out is free and doesn\'t commit you to anything. Our intake team aims to follow up within one business day.'),
         ("Is there a waitlist?", "Availability changes over time. When you reach out, we'll tell you honestly what's open and how long it may take. If we're not the right fit, we'll try to point you toward someone who is."),
@@ -408,7 +408,7 @@ def release():
 <section class="section" style="padding-top:clamp(36px,5vw,56px)">
   <div class="wrap">
     <article class="article">
-      <p><span class="dateline">NORTH LAS VEGAS, Nev., <time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time></span>: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that it has broadened its focus from veterans to any adult who needs a safe, steady place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.</p>
+      <p><span class="dateline">NORTH LAS VEGAS, Nev., <time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time></span>: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that it has broadened its focus from veterans to any adult who needs a safe, stable place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.</p>
       <p>The Phoenix Program provides safe, structured, substance-free housing and peer support, and helps residents connect with licensed medical, mental health and recovery care in the community. Its work began with a focus on veterans, and veterans remain central to who it serves. The program now welcomes people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are at risk of losing it, and others ready for a fresh start.</p>
       <p>The organization's guiding statement is: "{STATEMENT}"</p>
       <h2>A five-stage path to independence</h2>

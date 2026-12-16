@@ -53,7 +53,7 @@ def home(metrics):
     <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
     <div class="reveal">
       <h2>Our door is open to anyone ready to rebuild.</h2>
-      <p class="lead">We began with veterans, and they remain at the heart of our work. Today we welcome any adult who needs a steady place to start again.</p>
+      <p class="lead">We began with veterans, and they remain at the heart of our work. Today we welcome any adult who needs a stable place to start again.</p>
       <ul class="welcome-list">
         <li>People in, or ready for, recovery</li>
         <li>People living with mental health conditions</li>
@@ -100,7 +100,7 @@ def home(metrics):
 <section class="section statement center">
   <img class="bg" src="/assets/img/sunrise-ridge.jpg" alt="" width="1800" height="1012" loading="lazy">
   <div class="wrap">
-    <h2>When you're ready, we're here.</h2>
+    <h2>Reach out when you're ready.</h2>
     <div class="actions actions-center"><a class="btn btn-ochre" href="/intake">Start an inquiry</a><a class="btn btn-light" href="/schedule">Request a call</a></div>
   </div>
 </section>
