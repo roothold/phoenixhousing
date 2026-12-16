@@ -56,13 +56,14 @@ def home(metrics):
   <div class="wrap split">
     <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
     <div class="reveal">
-      <h2>Our door is open to anyone ready to rebuild.</h2>
-      <p class="lead">We began with veterans, and they remain at the heart of our work. Today we welcome any adult who needs a stable place to start again.</p>
+      <h2>Are you ready for a new beginning?</h2>
+      <p class="lead">We are committed to every adult who is ready to rebuild their life!</p>
+      <p class="welcome-intro">You are a likely candidate if:</p>
       <ul class="welcome-list">
-        <li>People in, or ready for, recovery</li>
-        <li>People living with mental health conditions</li>
-        <li>People who have lost their home, or are about to</li>
-        <li>Veterans and their families</li>
+        <li>You are in, or ready for, recovery</li>
+        <li>You live with mental or physical health conditions, or both</li>
+        <li>You have lost your home, or are about to</li>
+        <li>You are a veteran</li>
       </ul>
     </div>
   </div>
