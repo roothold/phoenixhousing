@@ -32,7 +32,7 @@
 <link rel="alternate" type="text/markdown" title="Site summary for AI assistants" href="/llms.txt">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=20261216e">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216g">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.phoenixhousinggroup.com/#organization","name":"Phoenix Housing Group","url":"https://www.phoenixhousinggroup.com/","logo":{"@type":"ImageObject","url":"https://www.phoenixhousinggroup.com/assets/img/logo.png","width":600,"height":215},"image":"https://www.phoenixhousinggroup.com/assets/img/og-share.jpg","description":"Phoenix Housing Group operates The Phoenix Program in North Las Vegas, Nevada: safe, structured housing and peer support for adults rebuilding their lives, with help connecting to licensed care in the community.","slogan":"Everyone deserves the opportunity to rise again.","founder":{"@type":"Person","name":"Michael Stokes","jobTitle":"Founder & CEO"},"telephone":"+17252041811","address":{"@type":"PostalAddress","addressLocality":"North Las Vegas","addressRegion":"NV","addressCountry":"US"},"areaServed":[{"@type":"City","name":"North Las Vegas"},{"@type":"City","name":"Las Vegas"},{"@type":"City","name":"Henderson"},{"@type":"AdministrativeArea","name":"Clark County, Nevada"}],"contactPoint":[{"@type":"ContactPoint","contactType":"intake","telephone":"+17252041811","areaServed":"US-NV","availableLanguage":"English"}],"knowsAbout":["Supportive housing","Recovery housing","Peer recovery support","Housing stability"]},{"@type":"WebSite","@id":"https://www.phoenixhousinggroup.com/#website","url":"https://www.phoenixhousinggroup.com/","name":"Phoenix Housing Group","publisher":{"@id":"https://www.phoenixhousinggroup.com/#organization"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://www.phoenixhousinggroup.com/schedule#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.phoenixhousinggroup.com/"},{"@type":"ListItem","position":2,"name":"Request a call","item":"https://www.phoenixhousinggroup.com/schedule"}]},{"@type":"WebPage","@id":"https://www.phoenixhousinggroup.com/schedule#webpage","url":"https://www.phoenixhousinggroup.com/schedule","name":"Request a Confidential Call | Phoenix Housing Group","description":"Request a confidential call with The Phoenix Program at a time that works for you. People seeking housing, families and partner agencies welcome.","isPartOf":{"@id":"https://www.phoenixhousinggroup.com/#website"},"about":{"@id":"https://www.phoenixhousinggroup.com/#organization"},"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.phoenixhousinggroup.com/assets/img/og-share.jpg"},"breadcrumb":{"@id":"https://www.phoenixhousinggroup.com/schedule#breadcrumb"}}]}</script>
 </head>
 <body>
@@ -51,7 +51,7 @@
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="/program">The Program</a><a href="/housing">Housing</a><a href="/impact">Impact</a><a href="/partnerships">Partnerships</a><a href="/about">About</a><a href="/faq">FAQ</a>
       <a class="btn btn-primary" href="/intake">Get started</a>
-      <div class="nav-secondary"><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
+      <div class="nav-secondary"><a href="tel:+17252041811">Call 725-204-1811</a><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
     </nav>
   </div>
 </header>
@@ -93,7 +93,7 @@
       <label class="checkbox"><input type="checkbox" name="sms_consent" value="Yes, opted in to text messages"> I agree to texts from The Phoenix Program (Phoenix Housing Group) about intake, appointments, rides, and replies to calls or texts. Texting is optional. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</label>
       <p class="sms-links"><a href="/privacy">Privacy Policy</a> <span class="sms-dot">&middot;</span> <a href="/sms-terms">SMS Terms &amp; Conditions</a></p>
     </div>
-    <div><label for="sc-for">This call is about <span class="req" aria-hidden="true">*</span></label><select id="sc-for" name="asking_for" required><option value="" disabled selected>Select one</option><option>Myself</option><option>A family member or friend</option><option>A client or patient (case manager, provider or agency)</option><option>Someone I am helping (veteran, neighbor or other)</option><option>Other</option></select></div>
+    <div><label for="sc-for">This call is about <span class="req" aria-hidden="true">*</span></label><select id="sc-for" name="asking_for" required data-topic-select><option value="" disabled selected>Select one</option><option data-key="self">Myself</option><option data-key="family">A family member or friend</option><option data-key="referral">A client or patient (case manager, provider or agency)</option><option>Someone I am helping (veteran, neighbor or other)</option><option>Other</option></select></div>
     <div><label for="sc-method">Call or text? <span class="req" aria-hidden="true">*</span></label>
       <select id="sc-method" name="best_contact" required><option value="" disabled selected>Select one</option><option>Phone call</option><option>Text first, then call</option></select></div>
     <div class="full"><span class="label-text" id="days-label">Best days <span class="req" aria-hidden="true">*</span></span>
@@ -170,6 +170,6 @@
   </div>
 </footer>
 <iframe name="phg_sink" class="phg-sink" title="Form submission target" aria-hidden="true" tabindex="-1"></iframe>
-<script src="/assets/js/main.js?v=20261216e" defer></script>
+<script src="/assets/js/main.js?v=20261216g" defer></script>
 </body>
 </html>

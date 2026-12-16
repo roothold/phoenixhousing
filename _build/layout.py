@@ -6,7 +6,7 @@ ORG = "Phoenix Housing Group"
 STATEMENT = "Everyone deserves the opportunity to rise again."
 PHONE_DISPLAY = "725-204-1811"
 PHONE_TEL = "+17252041811"
-ASSET_V = "20261216e"
+ASSET_V = "20261216g"
 ENDPOINT = "https://formsubmit.co/admin@phoenixhousinggroup.com"
 
 ARROW = ''
@@ -132,7 +132,7 @@ def header(active):
     <nav class="nav" id="nav" aria-label="Primary">
       {links}
       <a class="btn btn-primary" href="/intake">Get started</a>
-      <div class="nav-secondary"><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
+      <div class="nav-secondary"><a href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
     </nav>
   </div>
 </header>
@@ -234,8 +234,9 @@ ASKING_FOR = ["Myself", "A family member or friend", "A client or patient (case 
 
 
 def asking_for(id_, label="I am asking for"):
-    opts = "".join(f"<option>{esc(o)}</option>" for o in ASKING_FOR)
-    return f'''    <div><label for="{id_}">{label} <span class="req" aria-hidden="true">*</span></label><select id="{id_}" name="asking_for" required><option value="" disabled selected>Select one</option>{opts}</select></div>
+    keys = {"Myself": "self", "A family member or friend": "family", "A client or patient (case manager, provider or agency)": "referral"}
+    opts = "".join(f'<option data-key="{keys.get(o, "")}">{esc(o)}</option>' if o in keys else f"<option>{esc(o)}</option>" for o in ASKING_FOR)
+    return f'''    <div><label for="{id_}">{label} <span class="req" aria-hidden="true">*</span></label><select id="{id_}" name="asking_for" required data-topic-select><option value="" disabled selected>Select one</option>{opts}</select></div>
 '''
 
 

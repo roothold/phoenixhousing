@@ -1,6 +1,6 @@
 /* Hallmark audit (fix in place, not a re-theme) · brand: Phoenix Housing Group · genre: editorial
    critique: kept the brand's Newsreader/Inter type, warm paper and ochre; removed eyebrows, tracked caps, arrow glyphs and italic accents in headings;
-   waive 38i: the hero's 'rise again.' stays italic gold. It is the master brand statement and the site's signature, not a decorative accent. */
+   no waivers. *
 /* Phoenix Housing Group · site.css
    Mobile-first. Palette drawn from the warm/cool pairings in Sanzo Wada's
    Dictionary of Color Combinations: logo ochre, Vandyke brown, burnt sienna,
@@ -154,7 +154,7 @@ h1 em, h2 em { font-style: italic; font-weight: 380; color: var(--sienna); }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 100; border-bottom: 1px solid transparent; transition: border-color .2s; }
 .site-header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--paper-a88); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px); }
-body.nav-open .site-header::before { background: var(--paper); }
+html.nav-open .site-header::before { background: var(--paper); }
 .site-header.scrolled { border-bottom-color: var(--line); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 20px; }
 .brand { display: flex; align-items: center; flex: none; }
@@ -174,7 +174,7 @@ body.nav-open .site-header::before { background: var(--paper); }
 .nav .btn { margin-top: 28px; font-family: var(--sans); font-size: 1rem; border-bottom: 0; color: var(--hex-fff); padding: 13px 24px; }
 .nav .nav-secondary { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 26px; }
 .nav .nav-secondary a { font-family: var(--sans); font-size: .95rem; border: 0; padding: 4px 0; color: var(--muted); }
-body.nav-open { overflow: hidden; }
+html.nav-open { overflow: hidden; }
 
 /* Hero */
 /* Dawn sequence: the sky rises and warms, a sun-glow climbs from the horizon,
@@ -187,7 +187,9 @@ body.nav-open { overflow: hidden; }
 .hero .wrap { position: relative; z-index: 2; padding: 120px 0 clamp(48px, 8vw, 96px); }
 .hero h1 { color: var(--hex-fff); max-width: 12.5em; }
 .hero h1 em { color: var(--hex-ffc65a); }
-.hero .lead { color: var(--hex-f1e9dd); }
+.hero .lead { color: var(--hex-f1e9dd); max-width: 34em; }
+.hero-place { color: var(--hex-f1e9dd); font-size: .95rem; font-weight: 600; margin: 0 0 14px; }
+.hero-services { color: var(--white); font-size: clamp(1.1rem, 2.2vw, 1.3rem); font-weight: 600; margin: 4px 0 12px; }
 .hero-glow { position: absolute; left: 50%; bottom: -38%; width: min(150vw, 1500px); aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle, var(--glow-a55) 0%, var(--ochre-a28) 28%, var(--sienna-a12) 50%, var(--sienna-a) 68%); mix-blend-mode: screen; pointer-events: none; z-index: 1; }
 .hero-embers { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: 0; transition: opacity 2.4s ease; }
 .hero-embers.on { opacity: 1; }
@@ -202,7 +204,9 @@ body.nav-open { overflow: hidden; }
   .hero-rise .hero-glow { animation: dawn-sun 4.6s cubic-bezier(.16,.8,.24,1) .2s both, sun-breathe 7s ease-in-out 5s infinite alternate; }
   .hero-rise h1 .w > span { animation: rise-word 1s cubic-bezier(.2,.85,.2,1) both; animation-delay: calc(.25s + var(--i) * .07s); }
   .hero-rise h1 em .w > span { animation: rise-word 1.5s cubic-bezier(.16,.9,.2,1) both, ember-light 2.6s ease-out both; animation-delay: calc(.2s + var(--i) * .1s), calc(.6s + var(--i) * .1s); }
-  .hero-rise .lead { animation: rise-fade .9s cubic-bezier(.2,.8,.2,1) .7s both; }
+  .hero-rise .hero-place { animation: rise-fade .9s cubic-bezier(.2,.8,.2,1) .1s both; }
+  .hero-rise .hero-services { animation: rise-fade .9s cubic-bezier(.2,.8,.2,1) .6s both; }
+  .hero-rise .lead { animation: rise-fade .9s cubic-bezier(.2,.8,.2,1) .72s both; }
   .hero-rise .actions { animation: rise-fade .9s cubic-bezier(.2,.8,.2,1) .85s both; }
 }
 @keyframes dawn-sky { from { transform: translateY(7%) scale(1.14); filter: brightness(.38) saturate(.7); } 60% { filter: brightness(.85) saturate(1); } to { transform: none; filter: none; } }
@@ -548,3 +552,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 .h-small { font-size: clamp(1.35rem, 2.6vw, 1.7rem); font-weight: 480; line-height: 1.18; }
 .release-list h2 { margin: 6px 0 8px; }
 .release-list h2 a { color: var(--ink); text-decoration: none; }
+
+/* Tap targets in the footer legal row */
+.footer-bottom nav a { display: inline-flex; align-items: center; min-height: 44px; }

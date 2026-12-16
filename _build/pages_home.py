@@ -9,19 +9,20 @@ def _words(text, start):
 
 
 def hero():
-    plain, n = _words("Everyone deserves the opportunity to", 0)
-    signature, _ = _words("rise again.", n + 1)
+    headline, _ = _words("Your New Beginning Starts Here.", 0)
     return f'''
 <section class="hero hero-rise">
   <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <canvas class="hero-embers" aria-hidden="true"></canvas>
   <div class="wrap">
-    <h1 aria-label="Everyone deserves the opportunity to rise again."><span aria-hidden="true">{plain} <em>{signature}</em></span></h1>
-    <p class="lead">Safe housing and peer support in North Las Vegas.</p>
+    <p class="hero-place">North Las Vegas, Nevada</p>
+    <h1 aria-label="Your New Beginning Starts Here."><span aria-hidden="true">{headline}</span></h1>
+    <p class="hero-services">Housing. Medical Care. Psychiatric Care. Peer Support.</p>
+    <p class="lead">Phoenix Housing Group provides safe, structured housing and comprehensive support to help individuals restore stability, improve their well-being and build a foundation for independent living.</p>
     <div class="actions">
-      <a class="btn btn-ochre" href="/intake">Start an inquiry</a>
-      <a class="btn btn-light" href="/schedule">Request a confidential call</a>
+      <a class="btn btn-ochre" href="/intake">Get Started Today</a>
+      <a class="btn btn-light" href="/intake?topic=referral">Refer an Individual</a>
     </div>
   </div>
 </section>

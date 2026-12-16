@@ -32,7 +32,7 @@
 <link rel="alternate" type="text/markdown" title="Site summary for AI assistants" href="/llms.txt">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=20261216e">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216g">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.phoenixhousinggroup.com/#organization","name":"Phoenix Housing Group","url":"https://www.phoenixhousinggroup.com/","logo":{"@type":"ImageObject","url":"https://www.phoenixhousinggroup.com/assets/img/logo.png","width":600,"height":215},"image":"https://www.phoenixhousinggroup.com/assets/img/og-share.jpg","description":"Phoenix Housing Group operates The Phoenix Program in North Las Vegas, Nevada: safe, structured housing and peer support for adults rebuilding their lives, with help connecting to licensed care in the community.","slogan":"Everyone deserves the opportunity to rise again.","founder":{"@type":"Person","name":"Michael Stokes","jobTitle":"Founder & CEO"},"telephone":"+17252041811","address":{"@type":"PostalAddress","addressLocality":"North Las Vegas","addressRegion":"NV","addressCountry":"US"},"areaServed":[{"@type":"City","name":"North Las Vegas"},{"@type":"City","name":"Las Vegas"},{"@type":"City","name":"Henderson"},{"@type":"AdministrativeArea","name":"Clark County, Nevada"}],"contactPoint":[{"@type":"ContactPoint","contactType":"intake","telephone":"+17252041811","areaServed":"US-NV","availableLanguage":"English"}],"knowsAbout":["Supportive housing","Recovery housing","Peer recovery support","Housing stability"]},{"@type":"WebSite","@id":"https://www.phoenixhousinggroup.com/#website","url":"https://www.phoenixhousinggroup.com/","name":"Phoenix Housing Group","publisher":{"@id":"https://www.phoenixhousinggroup.com/#organization"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://www.phoenixhousinggroup.com/housing#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.phoenixhousinggroup.com/"},{"@type":"ListItem","position":2,"name":"Housing","item":"https://www.phoenixhousinggroup.com/housing"}]},{"@type":"WebPage","@id":"https://www.phoenixhousinggroup.com/housing#webpage","url":"https://www.phoenixhousinggroup.com/housing","name":"Housing in North Las Vegas | Phoenix Housing Group","description":"A clean, secure, furnished and substance-free residence in North Las Vegas with daily meals, peer support and a plan toward independent living. Submit a housing inquiry.","isPartOf":{"@id":"https://www.phoenixhousinggroup.com/#website"},"about":{"@id":"https://www.phoenixhousinggroup.com/#organization"},"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.phoenixhousinggroup.com/assets/img/og-share.jpg"},"breadcrumb":{"@id":"https://www.phoenixhousinggroup.com/housing#breadcrumb"}}]}</script>
 </head>
 <body>
@@ -51,7 +51,7 @@
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="/program">The Program</a><a href="/housing" aria-current="page">Housing</a><a href="/impact">Impact</a><a href="/partnerships">Partnerships</a><a href="/about">About</a><a href="/faq">FAQ</a>
       <a class="btn btn-primary" href="/intake">Get started</a>
-      <div class="nav-secondary"><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
+      <div class="nav-secondary"><a href="tel:+17252041811">Call 725-204-1811</a><a href="/schedule">Request a call</a><a href="/governance">Leadership &amp; governance</a><a href="/press">Newsroom</a><a href="/contact">Contact</a></div>
     </nav>
   </div>
 </header>
@@ -125,7 +125,7 @@
     <div><label for="housing-last">Last name <span class="req" aria-hidden="true">*</span></label><input id="housing-last" type="text" name="last_name" required autocomplete="family-name"></div>
     <div><label for="housing-email">Email <span class="req" aria-hidden="true">*</span></label><input id="housing-email" type="email" name="email" required autocomplete="email"></div>
     <div><label for="housing-phone">Phone</label><input id="housing-phone" type="tel" name="phone" autocomplete="tel"></div>
-    <div><label for="housing-role">I am asking for <span class="req" aria-hidden="true">*</span></label><select id="housing-role" name="asking_for" required><option value="" disabled selected>Select one</option><option>Myself</option><option>A family member or friend</option><option>A client or patient (case manager, provider or agency)</option><option>Someone I am helping (veteran, neighbor or other)</option><option>Other</option></select></div>
+    <div><label for="housing-role">I am asking for <span class="req" aria-hidden="true">*</span></label><select id="housing-role" name="asking_for" required data-topic-select><option value="" disabled selected>Select one</option><option data-key="self">Myself</option><option data-key="family">A family member or friend</option><option data-key="referral">A client or patient (case manager, provider or agency)</option><option>Someone I am helping (veteran, neighbor or other)</option><option>Other</option></select></div>
     <div><label for="housing-veteran">Veteran status <em>(optional)</em></label>
       <select id="housing-veteran" name="veteran_status"><option value="" selected>Select (optional)</option><option>Veteran</option><option>Not a veteran</option><option>Prefer not to say</option></select></div>
     <div><label for="housing-city">City or area</label><input id="housing-city" type="text" name="city_or_area" placeholder="e.g. North Las Vegas, Las Vegas, Henderson"></div>
@@ -197,6 +197,6 @@
   </div>
 </footer>
 <iframe name="phg_sink" class="phg-sink" title="Form submission target" aria-hidden="true" tabindex="-1"></iframe>
-<script src="/assets/js/main.js?v=20261216e" defer></script>
+<script src="/assets/js/main.js?v=20261216g" defer></script>
 </body>
 </html>

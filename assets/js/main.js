@@ -10,14 +10,23 @@
     if (!toggle || !nav) { return; }
     if (open) { var hb = document.querySelector('.site-header').getBoundingClientRect().bottom; document.documentElement.style.setProperty('--nav-top', Math.round(hb) + 'px'); }
     nav.classList.toggle('open', open);
-    document.body.classList.toggle('nav-open', open);
+    document.documentElement.classList.toggle('nav-open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   }
   if (toggle && nav) {
     toggle.addEventListener('click', function () { setNav(!nav.classList.contains('open')); });
     nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setNav(false); }); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { setNav(false); toggle.focus(); } });
+    document.addEventListener('keydown', function (e) {
+      if (!nav.classList.contains('open')) { return; }
+      if (e.key === 'Escape') { setNav(false); toggle.focus(); return; }
+      if (e.key === 'Tab') {
+        var items = [toggle].concat(Array.prototype.slice.call(nav.querySelectorAll('a')));
+        var first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
     window.matchMedia('(min-width: 1080px)').addEventListener('change', function (m) { if (m.matches) { setNav(false); } });
   }
 
