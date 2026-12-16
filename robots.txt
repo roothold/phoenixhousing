@@ -1,4 +1,9 @@
+# Phoenix Housing Group
 User-agent: *
 Allow: /
 Disallow: /thank-you
+Disallow: /_build/
+Disallow: /docs/
+
 Sitemap: https://www.phoenixhousinggroup.com/sitemap.xml
+# Plain-language summary for AI assistants: https://www.phoenixhousinggroup.com/llms.txt

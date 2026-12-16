@@ -1,0 +1,20 @@
+{
+  "name": "Phoenix Housing Group",
+  "short_name": "Phoenix",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f2ea",
+  "theme_color": "#231c15",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
