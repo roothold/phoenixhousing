@@ -167,7 +167,7 @@ def program():
   <div class="wrap">
     <h1>From crisis to independence, in five stages.</h1>
     <p class="lead">Housing, peer support and a path that eases as you grow.</p>
-    <div class="page-hero-image reveal"><img src="/assets/img/sunrise-redrock.jpg" alt="Morning sun rising over the red rock mountains outside Las Vegas" width="1800" height="1200" fetchpriority="high"></div>
+    <div class="page-hero-image reveal"><img src="/assets/img/sunrise-valley.jpg" alt="Sunrise over the Las Vegas valley and its surrounding mountains" width="1800" height="1286" fetchpriority="high"></div>
   </div>
 </section>
 

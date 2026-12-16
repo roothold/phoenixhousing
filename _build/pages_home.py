@@ -12,12 +12,13 @@ def hero():
     headline, _ = _words("Your New Beginning Starts Here.", 0)
     return f'''
 <section class="hero hero-rise">
-  <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
+  <div class="hero-media"><img src="/assets/img/sunrise-redrock.jpg" alt="" width="1800" height="1200" fetchpriority="high"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <canvas class="hero-embers" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="hero-place">North Las Vegas, Nevada</p>
     <h1 aria-label="Your New Beginning Starts Here."><span aria-hidden="true">{headline}</span></h1>
+    <p class="hero-hope">A hope and a future.</p>
     <p class="hero-services">Housing. Medical Care. Psychiatric Care. Peer Support.</p>
     <p class="lead">Phoenix Housing Group provides safe, structured housing and comprehensive support to help individuals restore stability, improve their well-being and build a foundation for independent living.</p>
     <div class="actions">
