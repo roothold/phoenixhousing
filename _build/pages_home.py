@@ -40,10 +40,10 @@ def home(metrics):
     return hero() + f'''
 <section class="section">
   <div class="wrap">
-    <h2 class="section-title reveal">Start where you are.</h2>
+    <h2 class="section-title pathways-title reveal">I'm here because&hellip;</h2>
     <div class="grid pathways">
-      <a class="card reveal" href="/intake"><h3>I need a safe place to live</h3><p>Reaching out is free and confidential.</p><span class="card-link">Start an inquiry</span></a>
-      <a class="card reveal" href="/schedule"><h3>I'm helping someone I love</h3><p>Talk it through with us first, on their behalf.</p><span class="card-link">Request a call</span></a>
+      <a class="card reveal" href="/intake"><h3>I need a safe place to live</h3><p>Reaching out is free and confidential.</p><span class="card-link">Apply Now</span></a>
+      <a class="card reveal" href="/schedule"><h3>I'm referring someone I love</h3><p>Call to find out how we can help your loved one.</p><span class="card-link">Schedule a Call</span></a>
       <a class="card reveal" href="/partnerships#referrals"><h3>I'm referring a client</h3><p>For providers, case managers and agencies.</p><span class="card-link">Make a referral</span></a>
       <a class="card reveal" href="/partnerships"><h3>I want to help</h3><p>Foundations, companies, artists and advocates.</p><span class="card-link">Explore partnerships</span></a>
     </div>

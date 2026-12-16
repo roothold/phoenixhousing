@@ -560,3 +560,7 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 
 /* Tap targets in the footer legal row */
 .footer-bottom nav a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Pathway cards: label and statements in capitals, statements underlined */
+.pathways-title { text-transform: uppercase; letter-spacing: .02em; }
+.pathways .card h3 { text-transform: uppercase; letter-spacing: .02em; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--ochre); text-underline-offset: .22em; font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.35; }
