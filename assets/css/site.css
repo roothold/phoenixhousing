@@ -185,9 +185,8 @@ html.nav-open { overflow: hidden; }
    Pure CSS, so it runs without JavaScript; embers are a small optional canvas. */
 .hero { position: relative; min-height: min(92svh, 860px); display: flex; align-items: flex-end; color: var(--hex-fff); overflow: hidden; background: var(--ink); }
 .hero-media { position: absolute; inset: 0; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 74% 40%; }
-.hero::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, var(--night-a60) 0%, var(--night-a30) 45%, var(--night-a00) 75%), linear-gradient(180deg, var(--night-a15) 0%, var(--night-a35) 45%, var(--night-a86) 100%); }
-@media (max-width: 899px) { .hero::after { background: linear-gradient(180deg, var(--night-a35) 0%, var(--night-a60) 40%, var(--night-a86) 100%); } }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, var(--night-a15) 0%, var(--night-a35) 40%, var(--night-a86) 100%); }
 .hero .wrap { position: relative; z-index: 2; padding: 120px 0 clamp(48px, 8vw, 96px); }
 .hero h1 { color: var(--hex-fff); max-width: 12.5em; }
 .hero h1 em { color: var(--hex-ffc65a); }
@@ -195,7 +194,7 @@ html.nav-open { overflow: hidden; }
 .hero-hope { font-family: var(--serif); font-weight: 600; font-size: clamp(1.6rem, 3.6vw, 2.4rem); line-height: 1.15; color: var(--hex-ffc65a); margin: -4px 0 18px; text-shadow: 0 1px 18px var(--night-a55); }
 .hero-place { color: var(--hex-f1e9dd); font-size: .95rem; font-weight: 600; margin: 0 0 14px; }
 .hero-services { color: var(--white); font-size: clamp(1.1rem, 2.2vw, 1.3rem); font-weight: 600; margin: 4px 0 12px; }
-.hero-glow { transform: translate(-50%, -50%); position: absolute; left: 77%; top: 40%; width: min(110vw, 1100px); aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle, var(--glow-a55) 0%, var(--ochre-a28) 28%, var(--sienna-a12) 50%, var(--sienna-a) 68%); mix-blend-mode: screen; pointer-events: none; z-index: 1; }
+.hero-glow { transform: translateX(-50%); position: absolute; left: 50%; bottom: -38%; width: min(150vw, 1500px); aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle, var(--glow-a55) 0%, var(--ochre-a28) 28%, var(--sienna-a12) 50%, var(--sienna-a) 68%); mix-blend-mode: screen; pointer-events: none; z-index: 1; }
 .hero-embers { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: 0; transition: opacity 2.4s ease; }
 .hero-embers.on { opacity: 1; }
 .hero h1 .w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .02em .14em; margin: 0 -.02em -.14em; }
@@ -217,7 +216,7 @@ html.nav-open { overflow: hidden; }
 }
 @keyframes dawn-sky { from { transform: translateY(7%) scale(1.14); filter: brightness(.38) saturate(.7); } 60% { filter: brightness(.85) saturate(1); } to { transform: none; filter: none; } }
 @keyframes dawn-shade { from { opacity: 1; background-color: var(--dusk-a55); } to { background-color: var(--dusk-a); } }
-@keyframes dawn-sun { from { transform: translate(-50%, -20%) scale(.6); opacity: 0; } 55% { opacity: .85; } to { transform: translate(-50%, -50%) scale(1); opacity: .55; } }
+@keyframes dawn-sun { from { transform: translate(-50%, 34%) scale(.7); opacity: 0; } 55% { opacity: .85; } to { transform: translate(-50%, 6%) scale(1); opacity: .55; } }
 @keyframes sun-breathe { from { opacity: .55; } to { opacity: .4; } }
 @keyframes rise-word { from { transform: translateY(108%); } to { transform: none; } }
 @keyframes ember-light { 0% { text-shadow: 0 1px 18px var(--night-a55); } 45% { text-shadow: 0 0 34px var(--glow-a75), 0 0 2px var(--glint-a9); } 100% { text-shadow: 0 1px 18px var(--night-a55), 0 0 22px var(--glow-a22); } }

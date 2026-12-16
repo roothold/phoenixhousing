@@ -12,7 +12,7 @@ def hero():
     headline, _ = _words("Your New Beginning Starts Here.", 0)
     return f'''
 <section class="hero hero-rise">
-  <div class="hero-media"><img src="/assets/img/sunrise-redrock.jpg" alt="" width="1800" height="1200" fetchpriority="high"></div>
+  <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <canvas class="hero-embers" aria-hidden="true"></canvas>
   <div class="wrap">
