@@ -9,18 +9,37 @@ then run this script and commit the generated .html, sitemap.xml and llms files.
 import json, os, re, html as htmlmod
 from datetime import date
 import layout as L
-import pages_core as C, pages_org as O, pages_forms as F
+import pages_core as C, pages_org as O, pages_forms as F, pages_home as Hm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = date.today().isoformat()
 metrics = json.load(open(os.path.join(ROOT, "data/impact.json")))["metrics"]
+
+def smart(html):
+    """Typographic quotes in visible text only (never inside tags, scripts or code)."""
+    out, skip = [], False
+    for part in re.split(r"(<[^>]+>)", html):
+        if part.startswith("<"):
+            low = part.lower()
+            if low.startswith(("<script", "<style", "<pre", "<code")): skip = True
+            elif low.startswith(("</script", "</style", "</pre", "</code")): skip = False
+            out.append(part); continue
+        if not skip and part:
+            part = re.sub(r"(\w)'(\w)", "\\1\u2019\\2", part)          # don't, we're
+            part = re.sub(r"(^|[\s(\[{>])'", "\\1\u2018", part)            # opening single
+            part = part.replace("'", "\u2019")
+            part = re.sub(r'(^|[\s(\[{])"', "\\1\u201c", part)
+            part = part.replace('"', "\u201d")
+        out.append(part)
+    return "".join(out)
+
 
 # path, file, nav, title, description, body, extra
 PAGES = [
     dict(path="/", file="index.html", nav="/", title="Phoenix Housing Group | Housing and Peer Support in North Las Vegas",
          og_title="Phoenix Housing Group | Everyone deserves the opportunity to rise again",
          desc="Safe, structured housing and peer support in North Las Vegas for adults rebuilding their lives after substance use, mental health challenges, losing a home or military service. Start a confidential inquiry.",
-         body=C.home(metrics), priority="1.0", llms="Overview: who we serve, how to get started and audience pathways."),
+         body=Hm.home(metrics), priority="1.0", llms="Overview: who we serve, how to get started and audience pathways."),
     dict(path="/program", file="program.html", nav="/program", title="The Phoenix Program: Five Stages to Independence | Phoenix Housing Group",
          desc="How The Phoenix Program works: housing, peer support and help reaching licensed care, with five stages that step support down as residents build independence.",
          body=C.program(), crumbs=[("The Phoenix Program", "/program")], image="/assets/img/og-share.jpg", priority="0.9",
@@ -78,7 +97,7 @@ PAGES = [
 for p in PAGES:
     if p.get("schema_type") == "FAQPage_wrapper":
         p["schema_type"] = "WebPage"
-    out = L.head(p) + L.header(p["nav"]) + p["body"] + L.footer()
+    out = L.head(p) + L.header(p["nav"]) + smart(p["body"]) + smart(L.footer())
     dest = os.path.join(ROOT, p["file"])
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     open(dest, "w").write(out)

@@ -1,6 +1,7 @@
 // Phoenix Housing Group site scripts
 (function () {
   document.documentElement.classList.remove('no-js');
+  document.documentElement.classList.add('js');
 
   // Mobile navigation
   var toggle = document.querySelector('.nav-toggle');
@@ -114,42 +115,75 @@
 
   // Forms: submit in the background, then always land on the branded thank-you page
   var ENDPOINT = 'https://formsubmit.co/ajax/admin@phoenixhousinggroup.com';
+  // Field-level errors, written next to the field and announced (native validation stays on without JS)
+  function messageFor(field) {
+    var v = field.validity;
+    if (v.valueMissing) { return field.type === 'checkbox' || field.type === 'radio' ? 'Please choose an option.' : 'Please fill this in.'; }
+    if (v.typeMismatch && field.type === 'email') { return 'Please enter an email address, like name@example.com.'; }
+    return field.validationMessage || 'Please check this answer.';
+  }
+  function setError(field, text) {
+    var id = (field.id || field.name) + '-error';
+    var box = document.getElementById(id);
+    if (!text) { field.removeAttribute('aria-invalid'); if (box) { box.remove(); } return; }
+    if (!box) {
+      box = document.createElement('span'); box.className = 'field-error'; box.id = id;
+      var anchor = field.closest('.choice-grid') || field;
+      anchor.insertAdjacentElement('afterend', box);
+    }
+    box.textContent = text;
+    field.setAttribute('aria-invalid', 'true');
+    var described = (field.getAttribute('aria-describedby') || '').split(' ').filter(function (x) { return x && x !== id; });
+    described.push(id); field.setAttribute('aria-describedby', described.join(' '));
+  }
   document.querySelectorAll('form[data-phg-form]').forEach(function (form) {
+    form.noValidate = true;
+    var live = document.createElement('p'); live.className = 'sr-only'; live.setAttribute('aria-live', 'polite'); form.appendChild(live);
+    form.addEventListener('input', function (e) { if (e.target.getAttribute('aria-invalid') && e.target.checkValidity()) { setError(e.target, ''); } });
+    form.addEventListener('change', function (e) {
+      var group = e.target.closest('[data-require-one]');
+      if (group && group.querySelector('input:checked')) { setError(group.querySelector('input'), ''); }
+    });
     form.addEventListener('submit', function (ev) {
-      // "At least one" checkbox groups (e.g. best days to call)
-      var groups = form.querySelectorAll('[data-require-one]');
-      for (var i = 0; i < groups.length; i++) {
-        if (!groups[i].querySelector('input:checked')) {
-          ev.preventDefault();
-          var first = groups[i].querySelector('input');
-          if (first) { first.setCustomValidity('Please choose at least one option.'); first.reportValidity(); first.addEventListener('change', function () { this.setCustomValidity(''); }, { once: true }); }
-          return;
-        }
-      }
-      if (!window.fetch || !window.FormData) { return; } // very old browsers: normal POST into the hidden frame
       ev.preventDefault();
+      var bad = [];
+      Array.prototype.forEach.call(form.elements, function (f) {
+        if (!f.willValidate || f.classList.contains('honey')) { return; }
+        if (!f.checkValidity()) { setError(f, messageFor(f)); bad.push(f); } else if (f.getAttribute('aria-invalid')) { setError(f, ''); }
+      });
+      form.querySelectorAll('[data-require-one]').forEach(function (group) {
+        var first = group.querySelector('input');
+        if (!group.querySelector('input:checked')) { setError(first, 'Please choose at least one day.'); bad.push(first); }
+      });
+      if (bad.length) {
+        live.textContent = bad.length === 1 ? 'One answer needs attention.' : bad.length + ' answers need attention.';
+        bad[0].focus();
+        return;
+      }
       var btn = form.querySelector('button[type=submit]');
       var label = btn ? btn.innerHTML : '';
-      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      if (btn) { btn.disabled = true; btn.setAttribute('aria-busy', 'true'); btn.textContent = 'Sending…'; }
+      live.textContent = 'Sending your message.';
       var note = form.querySelector('.form-error');
       if (note) { note.remove(); }
       var data = new FormData(form);
       data.delete('_next'); data.delete('_captcha');
       var smsBox = form.querySelector('input[name="sms_consent"]');
       if (smsBox) { data.set('sms_consent', smsBox.checked ? 'Yes, opted in to text messages' : 'No, did not opt in'); }
+      if (!window.fetch) { form.noValidate = false; form.submit(); return; }
       fetch(ENDPOINT, { method: 'POST', headers: { 'Accept': 'application/json' }, body: data })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, body: j }; }); })
         .then(function (res) {
           if (res.ok || (res.body && String(res.body.message || '').toLowerCase().indexOf('activat') > -1)) {
             window.location.href = '/thank-you';
-          } else { throw new Error(res.body && res.body.message ? res.body.message : 'Send failed'); }
+          } else { throw new Error('Send failed'); }
         })
         .catch(function () {
-          if (btn) { btn.disabled = false; btn.innerHTML = label; }
+          if (btn) { btn.disabled = false; btn.removeAttribute('aria-busy'); btn.innerHTML = label; }
           var p = document.createElement('p');
           p.className = 'form-error';
           p.setAttribute('role', 'alert');
-          p.textContent = 'Sorry, your message could not be sent just now. Please try again in a moment.';
+          p.textContent = 'Your message could not be sent just now. Please try again, or call 725-204-1811.';
           form.appendChild(p);
         });
     });

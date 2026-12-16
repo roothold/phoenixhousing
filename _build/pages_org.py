@@ -20,15 +20,14 @@ def impact(metrics):
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Impact</span>
-    <h1>Impact, measured <em>honestly.</em></h1>
-    <p class="lead">This dashboard shows only figures verified against Phoenix Housing Group's own operational records. Where a number isn't verified yet, we say so.</p>
+    <h1>Impact.</h1>
+    <p class="lead">Only figures checked against our own records appear here.</p>
   </div>
 </section>
 
 <section class="section paper-2">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Dashboard</span><h2>What we measure.</h2></div>
+    <div class="section-head reveal"><h2>What we measure.</h2></div>
     <div class="tiles">
 {impact_tiles(metrics)}
     </div>
@@ -38,8 +37,7 @@ def impact(metrics):
 <section class="section">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">Our standard</span>
-      <h2>Every number has to earn its place.</h2>
+      <h2>Our rules for every figure.</h2>
       <p class="lead">Trust is built on accuracy. These rules apply to every figure on this page.</p>
     </div>
     <div class="reveal">
@@ -84,16 +82,14 @@ def governance():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Leadership &amp; governance</span>
-    <h1>Transparent by design.</h1>
-    <p class="lead">Residents, families, providers, agencies and partners deserve to know who we are, how we're run and how residents are protected. This page is where we publish it.</p>
+    <h1>Leadership and governance.</h1>
+    <p class="lead">Who leads Phoenix, how it is run, and how residents are protected.</p>
   </div>
 </section>
 
 <section class="section paper-2">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">Leadership</span>
       <h2>Who leads Phoenix.</h2>
       <div class="card" style="margin-top:28px">
         <div class="person"><h3 style="margin:0">Michael Stokes</h3><span class="role">Founder &amp; Chief Executive Officer</span></div>
@@ -104,7 +100,6 @@ def governance():
       <p class="small" style="margin-top:18px">Profiles for other members of our leadership team, and their professional credentials, will be added as they are confirmed.</p>
     </div>
     <div class="reveal">
-      <span class="eyebrow">Operating structure</span>
       <h2>How we're organized.</h2>
       <p>Phoenix Housing Group operates The Phoenix Program from its residence in North Las Vegas, Nevada. The Phoenix Program is powered by Morton Property Group, LLC.</p>
       <p>Our services fall into three distinct categories. Phoenix provides <strong>housing</strong> and <strong>peer support</strong>. <strong>Licensed clinical care</strong> is provided by licensed professionals, who are responsible for the care they deliver. <a href="/program#services">See how the pieces fit together.</a></p>
@@ -116,7 +111,6 @@ def governance():
 <section class="section" id="safeguarding">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">Resident safeguarding</span>
       <h2>Safety and dignity, protected.</h2>
       <p class="lead">Every resident has the right to be safe, to be treated with respect and to be heard.</p>
       <p>Our full safeguarding and grievance policy is in preparation and will be published below. In the meantime, anyone can raise a concern.</p>
@@ -134,7 +128,7 @@ def governance():
 
 <section class="section paper-2" id="disclosures">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Disclosures</span><h2>What we publish, and when.</h2><p class="lead">A plain record of what's available now and what's still being prepared. We'll update it as each item is published.</p></div>
+    <div class="section-head reveal"><h2>What we publish, and when.</h2><p class="lead">A plain record of what's available now and what's still being prepared. We'll update it as each item is published.</p></div>
     <div class="table-scroll reveal">
       <table class="register">
         <thead><tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Details</th></tr></thead>
@@ -192,16 +186,15 @@ def partnerships():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Partnerships</span>
-    <h1>Help people <em>rise again.</em></h1>
-    <p class="lead">Lasting change takes many hands. We partner with organizations and individuals who share our belief that everyone deserves a fresh start, and who value doing it with integrity.</p>
+    <h1>Partner with Phoenix.</h1>
+    <p class="lead">Lasting change takes many hands, working openly and in writing.</p>
     <div class="page-hero-image reveal"><img src="/assets/img/nevada-mountains.jpg" alt="A road leading toward Nevada mountains under a pink evening sky" width="1800" height="1200" fetchpriority="high"></div>
   </div>
 </section>
 
 <section class="section paper-2">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Ways to partner</span><h2>Find your place in the work.</h2></div>
+    <div class="section-head reveal"><h2>Ways to partner.</h2></div>
     <div class="grid two" style="gap:18px">
 {cards}
     </div>
@@ -210,7 +203,7 @@ def partnerships():
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">How partnership works</span><h2>Clear, careful and in writing.</h2></div>
+    <div class="section-head reveal"><h2>How a partnership comes together.</h2></div>
     <ol class="timeline">
       <li class="reveal"><span class="n">01</span><div><h3>A conversation</h3><p>We learn what you hope to achieve and share how The Phoenix Program works today.</p></div></li>
       <li class="reveal"><span class="n">02</span><div><h3>Due diligence, both ways</h3><p>You see our structure, governance and verified data. We make sure the fit protects residents' safety and dignity.</p></div></li>
@@ -224,7 +217,6 @@ def partnerships():
 <section class="section paper-2" id="inquiry">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">Partnership inquiry</span>
       <h2>Let's talk.</h2>
       <p class="lead">Tell us about your organization and what you'd like to explore. A member of our leadership team will follow up.</p>
       <p>Want to refer someone for housing? Use the <a href="/intake">intake form</a> instead. It reaches our intake team directly.</p>
@@ -239,9 +231,8 @@ def community():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Community</span>
-    <h1>Good neighbors, <em>by design.</em></h1>
-    <p class="lead">A fresh start happens in a community, not apart from one. We want our residence to be a good neighbor, and our residents to feel they belong.</p>
+    <h1>Being a good neighbor.</h1>
+    <p class="lead">A fresh start happens in a community.</p>
     <figure class="page-hero-image reveal"><img src="/assets/img/coffee-conversation.jpg" alt="A woman and a man share a laugh over coffee on a sofa at home" width="1800" height="1218" fetchpriority="high" style="object-position:50% 30%"></figure>
   </div>
 </section>
@@ -249,14 +240,13 @@ def community():
 <section class="section">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">For our neighbors</span>
       <h2>Questions are welcome.</h2>
       <p class="lead">If you live or work near our residence and have a question, an idea or a concern, we want to hear it directly.</p>
       <div class="actions"><a class="btn btn-primary" href="/contact?topic=neighbor">Contact us as a neighbor {ARROW}</a></div>
     </div>
     <div class="reveal">
       <ul class="check">
-        <li>A direct line to our team, not a voicemail box that goes nowhere</li>
+        <li>A direct line to our team</li>
         <li>A calm, well-kept, substance-free residence</li>
         <li>Respect for residents' privacy, and for yours</li>
       </ul>
@@ -266,7 +256,7 @@ def community():
 
 <section class="section paper-2">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Get involved</span><h2>Ways to help.</h2></div>
+    <div class="section-head reveal"><h2>Ways to help.</h2></div>
     <div class="grid two">
       <a class="card reveal" href="/partnerships#referrals"><h3>Refer someone</h3><p>Know someone who needs a steady place to rebuild? Point them our way, or reach out on their behalf.</p><span class="link-arrow">How referrals work {ARROW}</span></a>
       <a class="card reveal" href="/partnerships#community"><h3>Partner as an organization</h3><p>Congregations, recovery groups, colleges and neighborhood groups can offer mentoring, welcome and resources.</p><span class="link-arrow">Community partnerships {ARROW}</span></a>
@@ -329,9 +319,8 @@ def faq():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Questions &amp; answers</span>
     <h1>Frequently asked questions.</h1>
-    <p class="lead">Straight answers about the program, our housing, how to get started and how we work. Don't see your question? <a href="/contact">Ask us.</a></p>
+    <p class="lead">Straight answers. Don't see yours? <a href="/contact">Ask us.</a></p>
   </div>
 </section>
 <section class="section paper-2 faq" style="padding-top:clamp(48px,7vw,80px)">
@@ -352,23 +341,20 @@ def press():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Newsroom</span>
     <h1>News and media resources.</h1>
-    <p class="lead">Announcements from Phoenix Housing Group, background for journalists, and approved brand assets.</p>
+    <p class="lead">Announcements, background for journalists, and our logos.</p>
   </div>
 </section>
 
 <section class="section paper-2" style="padding-top:clamp(48px,7vw,80px)">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">Press releases</span>
       <ul class="release-list">
-        <li><time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time><h3><a href="{RELEASE_SLUG}">{RELEASE_TITLE}</a></h3><p class="muted">{RELEASE_SUB}</p><a class="link-arrow" href="{RELEASE_SLUG}">Read the release {ARROW}</a></li>
+        <li><time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time><h2 class="h-small"><a href="{RELEASE_SLUG}">{RELEASE_TITLE}</a></h2><p class="muted">{RELEASE_SUB}</p><a class="link-arrow" href="{RELEASE_SLUG}">Read the release {ARROW}</a></li>
       </ul>
     </div>
     <div class="reveal">
       <div class="card">
-        <span class="eyebrow">Media contact</span>
         <h3>Working on a story?</h3>
         <p>Use the contact form and choose "Media or press." We aim to respond within one business day.</p>
         <div class="actions" style="margin-top:22px"><a class="btn btn-primary" href="/contact?topic=media">Contact our team {ARROW}</a></div>
@@ -381,12 +367,10 @@ def press():
 <section class="section">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">About Phoenix Housing Group</span>
       <h2>Boilerplate</h2>
       <p>{BOILERPLATE}</p>
     </div>
     <div class="reveal">
-      <span class="eyebrow">Style notes</span>
       <h2>Writing about our work</h2>
       <ul class="check">
         <li>Please use person-first language: "people in recovery," "people experiencing homelessness."</li>
@@ -400,7 +384,7 @@ def press():
 
 <section class="section paper-2" id="brand-assets">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Brand assets</span><h2>Logos</h2><p class="lead">Please don't alter, recolor or crop the logo, and leave clear space around it.</p></div>
+    <div class="section-head reveal"><h2>Logos</h2><p class="lead">Please don't alter, recolor or crop the logo, and leave clear space around it.</p></div>
     <div class="asset-grid">
       <div class="asset reveal"><div class="swatch"><img src="/assets/img/logo.png" alt="Phoenix Housing Group logo, full color" width="600" height="215" loading="lazy"></div><a class="link-arrow" href="/assets/img/logo.png" download>Full color, for light backgrounds (PNG) {ARROW}</a></div>
       <div class="asset reveal"><div class="swatch dark"><img src="/assets/img/logo-light.png" alt="Phoenix Housing Group logo, light version" width="600" height="215" loading="lazy"></div><a class="link-arrow" href="/assets/img/logo-light.png" download>Light, for dark backgrounds (PNG) {ARROW}</a></div>
@@ -416,7 +400,7 @@ def release():
 <section class="page-hero" style="padding-bottom:0">
   <div class="wrap">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/press">Newsroom</a></li><li aria-current="page">Press release</li></ol></nav>
-    <span class="eyebrow">Press release · For immediate release</span>
+    <p class="small">For immediate release</p>
     <h1 style="font-size:clamp(2.2rem,6vw,4rem)">{RELEASE_TITLE}</h1>
     <p class="lead">{RELEASE_SUB}</p>
   </div>

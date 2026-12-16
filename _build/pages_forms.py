@@ -73,16 +73,14 @@ def intake():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Start an inquiry</span>
     <h1>Take the first step.</h1>
-    <p class="lead">A short, confidential form. Reaching out is free, and a real person from our intake team will follow up.</p>
+    <p class="lead">A short, confidential form. A real person will follow up.</p>
   </div>
 </section>
 <section class="section paper-2" style="padding-top:clamp(48px,7vw,80px)">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">What happens next</span>
-      <h2>Simple, human, no pressure.</h2>
+      <h2>What happens after you send it.</h2>
       <ol class="timeline">
         <li><span class="n">01</span><div><h3>Share a little</h3><p>Fill in what you're comfortable with. Only a few fields are required.</p></div></li>
         <li><span class="n">02</span><div><h3>We reach out</h3><p>Our intake team aims to contact you within one business day, using the method you choose.</p></div></li>
@@ -128,17 +126,15 @@ def schedule():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Request a confidential call</span>
-    <h1>Talk to a real person, when it suits you.</h1>
-    <p class="lead">People looking for housing, families and partner agencies can request a call. Tell us when you're free and we'll confirm the time with you.</p>
+    <h1>Request a confidential call.</h1>
+    <p class="lead">Tell us when you're free and we'll confirm a time.</p>
   </div>
 </section>
 <section class="section paper-2" style="padding-top:clamp(48px,7vw,80px)">
   <div class="wrap split top">
     <div class="reveal">
-      <span class="eyebrow">What to expect</span>
-      <h2>Confidential. Judgment-free. Practical.</h2>
-      <p class="lead">You'll speak with a member of our intake or peer support team, not an automated line. We'll listen, answer your questions and talk through next steps.</p>
+      <h2>What a call is like.</h2>
+      <p class="lead">You'll speak with a member of our intake or peer support team. We'll listen, answer your questions and talk through next steps.</p>
       <ul class="check">
         <li>About 20 minutes, by phone, or text first if you prefer</li>
         <li>No paperwork needed before the call</li>
@@ -177,21 +173,20 @@ def contact():
     return f'''
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Contact</span>
     <h1>We read every message.</h1>
-    <p class="lead">Questions about the program, referrals, partnerships, media or a concern? Reach out and a member of our team will follow up.</p>
+    <p class="lead">Questions, referrals, partnerships, media or a concern: a person on our team will reply.</p>
   </div>
 </section>
 <section class="section paper-2" id="partners" style="padding-top:clamp(48px,7vw,80px)">
   <div class="wrap split top">
     <div class="reveal">
-      <h3>Looking for housing or support?</h3>
+      <h2 class="h-small">Looking for housing or support?</h2>
       <p>The quickest route is the <a href="/intake">intake form</a>, or <a href="/schedule">request a confidential call</a>.</p>
-      <h3 style="margin-top:32px">Call us</h3>
+      <h2 class="h-small" style="margin-top:32px">Call us</h2>
       <p><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></p>
-      <h3 style="margin-top:32px">Partners, agencies and referrals</h3>
+      <h2 class="h-small" style="margin-top:32px">Partners, agencies and referrals</h2>
       <p>Providers, agencies, funders, companies and community organizations can learn more on our <a href="/partnerships">partnerships page</a>, or choose the matching topic here.</p>
-      <h3 style="margin-top:32px">Media</h3>
+      <h2 class="h-small" style="margin-top:32px">Media</h2>
       <p>Visit the <a href="/press">newsroom</a> for background and brand assets, or choose "Media or press" below.</p>
       <div class="notice" style="margin-top:28px">{INFO}<p>This form isn't monitored around the clock. If you need help right now, call or text <a href="tel:988">988</a>, or call <a href="tel:911">911</a> in an emergency.</p></div>
     </div>
@@ -205,7 +200,6 @@ def privacy():
     return '''
 <section class="section">
   <div class="wrap prose">
-    <span class="eyebrow">Legal</span>
     <h1 style="font-size:clamp(2.4rem,6vw,3.8rem)">Privacy Policy</h1>
     <p class="lead">Phoenix Housing Group respects your privacy. This policy explains what information we collect through this website and how we use it. It also covers our nondiscrimination, accessibility and photo credit notices.</p>
     <h2>Information we collect</h2>
@@ -243,7 +237,6 @@ def sms_terms():
     return f'''
 <section class="section">
   <div class="wrap prose">
-    <span class="eyebrow">Text messaging</span>
     <h1 style="font-size:clamp(2.4rem,6vw,3.8rem)">SMS Terms and Conditions</h1>
     <p class="lead">The Phoenix Program sends intake, appointment, and transportation updates, plus replies to calls or texts, to people who opt in. Texting is optional. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help, or call <a href="tel:17252041811">725-204-1811</a>. See our <a href="/privacy">Privacy Policy</a>.</p>
     <h2>Programs and message types</h2>
@@ -271,7 +264,6 @@ def thank_you():
 <section class="thanks">
   <div class="wrap narrow">
     <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
-    <span class="eyebrow">Received</span>
     <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Thank you. Your first step is taken.</h1>
     <p class="lead">Your message has reached the Phoenix Housing Group team. We aim to follow up within one business day, using the contact method you chose.</p>
     <p class="small">If you need help right now, call or text <a href="tel:988">988</a>. In an emergency, call <a href="tel:911">911</a>.</p>
@@ -286,7 +278,6 @@ def not_found():
 <section class="thanks">
   <div class="wrap narrow">
     <img src="/assets/img/logo-mark.png" alt="" width="95" height="128" style="width:72px;margin:0 auto 24px">
-    <span class="eyebrow">Page not found</span>
     <h1 style="font-size:clamp(2.4rem,6vw,4rem)">That page has moved on.</h1>
     <p class="lead">The page you're looking for doesn't exist or may have moved.</p>
     <div class="actions"><a class="btn btn-primary" href="/">Back to home</a><a class="btn btn-ghost" href="/intake">Start an inquiry</a></div>

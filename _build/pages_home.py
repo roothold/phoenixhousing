@@ -1,0 +1,107 @@
+"""Home page (experience v2): one idea per section, short copy, same verified facts."""
+from pages_core import impact_tiles, any_verified, stages_html
+
+
+def _words(text, start):
+    parts = text.split()
+    html = " ".join(f'<span class="w" style="--i:{start + i}"><span>{w}</span></span>' for i, w in enumerate(parts))
+    return html, start + len(parts)
+
+
+def hero():
+    plain, n = _words("Everyone deserves the opportunity to", 0)
+    signature, _ = _words("rise again.", n + 1)
+    return f'''
+<section class="hero hero-rise">
+  <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <canvas class="hero-embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1 aria-label="Everyone deserves the opportunity to rise again."><span aria-hidden="true">{plain} <em>{signature}</em></span></h1>
+    <p class="lead">Safe housing and peer support in North Las Vegas.</p>
+    <div class="actions">
+      <a class="btn btn-ochre" href="/intake">Start an inquiry</a>
+      <a class="btn btn-light" href="/schedule">Request a confidential call</a>
+    </div>
+  </div>
+</section>
+'''
+
+
+def home(metrics):
+    if any_verified(metrics):
+        verified = [m for m in metrics if m.get("status") == "verified"]
+        impact_block = f'<div class="tiles">{impact_tiles(verified, 3)}</div>'
+    else:
+        impact_block = ('<p class="pending-note reveal">Our first figures are being checked now. '
+                        'Until then, we would rather show nothing than a guess.</p>')
+    return hero() + f'''
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title reveal">Start where you are.</h2>
+    <div class="grid pathways">
+      <a class="card reveal" href="/intake"><h3>I need a safe place to live</h3><p>Reaching out is free and confidential.</p><span class="card-link">Start an inquiry</span></a>
+      <a class="card reveal" href="/schedule"><h3>I'm helping someone I love</h3><p>Talk it through with us first, on their behalf.</p><span class="card-link">Request a call</span></a>
+      <a class="card reveal" href="/partnerships#referrals"><h3>I'm referring a client</h3><p>For providers, case managers and agencies.</p><span class="card-link">Make a referral</span></a>
+      <a class="card reveal" href="/partnerships"><h3>I want to help</h3><p>Foundations, companies, artists and advocates.</p><span class="card-link">Explore partnerships</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section paper-2">
+  <div class="wrap split">
+    <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
+    <div class="reveal">
+      <h2>Our door is open to anyone ready to rebuild.</h2>
+      <p class="lead">We began with veterans, and they remain at the heart of our work. Today we welcome any adult who needs a steady place to start again.</p>
+      <ul class="welcome-list">
+        <li>People in, or ready for, recovery</li>
+        <li>People living with mental health conditions</li>
+        <li>People who have lost their home, or are about to</li>
+        <li>Veterans and their families</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title reveal">Clear about who does what.</h2>
+    <div class="grid services">
+      <article class="card reveal"><h3>Housing</h3><p>A furnished, substance-free home in North Las Vegas, with meals and daily structure.</p><p class="provider">Provided by Phoenix</p></article>
+      <article class="card reveal"><h3>Peer support</h3><p>Mentors with lived experience help with goals, routines, benefits and appointments.</p><p class="provider">Provided by Phoenix</p></article>
+      <article class="card reveal"><h3>Clinical care</h3><p>Medical, mental health and recovery treatment. We help residents reach it.</p><p class="provider">Provided by licensed professionals</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section slate">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Support that lightens as you grow stronger.</h2>
+      <p class="lead">Five stages. At each one, structured support steps down by about a fifth.</p>
+    </div>
+    <div class="stages">{stages_html(compact=True)}</div>
+    <p class="section-more reveal"><a href="/program">How the program works</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split top">
+    <div class="reveal">
+      <h2>Measured honestly.</h2>
+      <p class="lead">We publish a figure only after it has been checked against our own records.</p>
+      <p><a href="/impact">What we measure</a></p>
+    </div>
+    <div class="reveal">{impact_block}</div>
+  </div>
+</section>
+
+<section class="section statement center">
+  <img class="bg" src="/assets/img/sunrise-ridge.jpg" alt="" width="1800" height="1012" loading="lazy">
+  <div class="wrap">
+    <h2>When you're ready, we're here.</h2>
+    <div class="actions actions-center"><a class="btn btn-ochre" href="/intake">Start an inquiry</a><a class="btn btn-light" href="/schedule">Request a call</a></div>
+  </div>
+</section>
+'''
