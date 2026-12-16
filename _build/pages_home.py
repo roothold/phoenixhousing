@@ -9,21 +9,22 @@ def _words(text, start):
 
 
 def hero():
-    headline, _ = _words("Your New Beginning Starts Here.", 0)
+    headline, _ = _words("Your new beginning starts here.", 0)
     return f'''
 <section class="hero hero-rise">
   <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <canvas class="hero-embers" aria-hidden="true"></canvas>
   <div class="wrap">
-    <p class="hero-place">North Las Vegas, Nevada</p>
-    <h1 aria-label="Your New Beginning Starts Here."><span aria-hidden="true">{headline}</span></h1>
-    <p class="hero-hope">A hope and a future.</p>
-    <p class="hero-services">Housing. Medical Care. Psychiatric Care. Peer Support.</p>
-    <p class="lead">Phoenix Housing Group provides safe, structured housing and comprehensive support to help individuals restore stability, improve their well-being and build a foundation for independent living.</p>
+    <p class="hero-place"><span>North Las Vegas, Nevada</span></p>
+    <h1 aria-label="Your new beginning starts here."><span aria-hidden="true">{headline}</span></h1>
+    <p class="hero-services">Safe, Supportive Housing. Access to Medical &amp; Behavioral Health Services. Transportation. Meaningful Support.</p>
+    <span class="hero-rule" aria-hidden="true"></span>
+    <p class="hero-more">More than housing.</p>
+    <p class="hero-hope">A path to <strong>HOPE</strong> and a <strong>FUTURE</strong>.</p>
     <div class="actions">
-      <a class="btn btn-ochre" href="/intake">Find Housing and Support</a>
-      <a class="btn btn-light" href="/intake?topic=referral">Refer an Individual</a>
+      <a class="btn btn-ochre" href="/intake">Find Housing &amp; Support <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-light" href="/intake?topic=referral">Refer an Individual <span aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
