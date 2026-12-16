@@ -486,7 +486,7 @@ textarea { min-height: 140px; resize: vertical; }
   html { scroll-padding-top: 96px; }
   .brand img { height: 52px; }
   .nav-toggle { display: none; }
-  .nav, .js .nav { position: static; inset: auto; flex-direction: row; align-items: center; gap: 30px; padding: 0; background: none; overflow: visible; visibility: visible; opacity: 1; transform: none; }
+  .nav, .js .nav { width: auto; margin-left: auto; justify-content: flex-end; position: static; inset: auto; flex-direction: row; align-items: center; gap: 30px; padding: 0; background: none; overflow: visible; visibility: visible; opacity: 1; transform: none; }
   .nav a { font-family: var(--sans); font-size: .93rem; font-weight: 500; color: var(--ink-2); border: 0; padding: 6px 0; position: relative; }
   .nav a:hover { color: var(--ink); }
   .nav a[aria-current="page"] { color: var(--ink); }
