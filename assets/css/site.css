@@ -260,8 +260,6 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: in
 
 /* Services distinction */
 .services .card { border-top: 4px solid var(--ochre); }
-.services .card:nth-child(2) { border-top-color: var(--sage); }
-.services .card:nth-child(3) { border-top-color: var(--slate-2); }
 .services dl { margin: 18px 0 0; display: grid; gap: 14px; }
 .services dt { font-size: .9rem; font-weight: 650; color: var(--ink-2); }
 .services dd { margin: 2px 0 0; color: var(--muted); font-size: .97rem; }
@@ -573,3 +571,5 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
   .jobs-card .card-link { margin-top: 0; padding-top: 0; }
 }
 .welcome-intro { margin: 1.6rem 0 .2rem; font-weight: 600; color: var(--ink); }
+.services .card.clinical { border-top-color: var(--slate-2); }
+.services .card.peer { border-top-color: var(--sage); }

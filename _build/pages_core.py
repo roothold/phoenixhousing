@@ -42,12 +42,12 @@ SERVICES = f'''<div class="grid services">
     <p>A furnished, substance-free residence in North Las Vegas with daily structure, meals and a stable base to rebuild from.</p>
     <dl><dt>Who provides it</dt><dd>Phoenix Housing Group.</dd><dt>What it is not</dt><dd>Emergency shelter, a hospital or a treatment facility.</dd></dl>
   </article>
-  <article class="card reveal">
+  <article class="card peer reveal">
     <h3>Peer support</h3>
     <p>Encouragement, mentoring and practical help from staff who have lived experience of recovery and rebuilding: goal-setting, routines, benefits, appointments and transportation planning.</p>
     <dl><dt>Who provides it</dt><dd>Phoenix Program peer support staff.</dd><dt>What it is not</dt><dd>Therapy, counseling, diagnosis or medical treatment.</dd></dl>
   </article>
-  <article class="card reveal">
+  <article class="card clinical reveal">
     <h3>Licensed clinical care</h3>
     <p>Medical care, mental health care, counseling, medication and substance use treatment. We help residents find providers, keep appointments and get there.</p>
     <dl><dt>Who provides it</dt><dd>Licensed clinicians and providers, who are responsible for the care they deliver.</dd><dt>Our role</dt><dd>Connection, coordination with the resident's consent, and day-to-day encouragement.</dd></dl>

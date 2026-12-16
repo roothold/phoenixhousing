@@ -71,11 +71,13 @@ def home(metrics):
 
 <section class="section">
   <div class="wrap">
-    <h2 class="section-title reveal">Clear about who does what.</h2>
+    <h2 class="section-title reveal">Services offered</h2>
     <div class="grid services">
-      <article class="card reveal"><h3>Housing</h3><p>A furnished, substance-free home in North Las Vegas, with meals and daily structure.</p><p class="provider">Provided by Phoenix</p></article>
-      <article class="card reveal"><h3>Peer support</h3><p>Mentors with lived experience help with goals, routines, benefits and appointments.</p><p class="provider">Provided by Phoenix</p></article>
-      <article class="card reveal"><h3>Clinical care</h3><p>Medical, mental health and recovery treatment. We help residents reach it.</p><p class="provider">Provided by licensed professionals</p></article>
+      <article class="card reveal"><h3>Housing</h3><p>We offer furnished respite housing in North Las Vegas that is substance-free, with structured living.</p><p class="provider">Provided by Phoenix Housing Group</p></article>
+      <article class="card reveal"><h3>Meals</h3><p>Each individual receives three meals a day.</p><p class="provider">Provided by The Phoenix Program</p></article>
+      <article class="card reveal"><h3>Transportation</h3><p>We provide transportation to each individual&rsquo;s clinical care appointments.</p><p class="provider">Provided by The Phoenix Program</p></article>
+      <article class="card clinical reveal"><h3>Clinical care</h3><p>We connect individuals with medical, mental health and recovery treatment.</p><p class="provider">Provided by licensed medical professionals</p></article>
+      <article class="card reveal"><h3>Peer support</h3><p>Mentors with lived experience help our residents reach their goals, establish and maintain routines, access benefits and schedule appointments.</p><p class="provider">Provided by The Phoenix Program</p></article>
     </div>
   </div>
 </section>
