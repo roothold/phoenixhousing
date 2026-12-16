@@ -85,11 +85,11 @@ def home(metrics):
 <section class="section slate">
   <div class="wrap">
     <div class="section-head reveal">
-      <h2>Support that lightens as you grow stronger.</h2>
-      <p class="lead">Five stages. At each one, structured support steps down by about a fifth.</p>
+      <h2>As <span class="h-gold">you</span> grow <span class="h-gold">stronger</span>, our level of support lightens by 1/5.</h2>
+      <p class="lead">Below are the five stages of our structured support system.</p>
     </div>
     <div class="stages">{stages_html(compact=True)}</div>
-    <p class="section-more reveal"><a href="/program">How the program works</a></p>
+    <p class="section-more section-more-lg reveal"><a href="/program">How the program works</a></p>
   </div>
 </section>
 

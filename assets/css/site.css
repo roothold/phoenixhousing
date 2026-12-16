@@ -573,3 +573,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 .welcome-intro { margin: 1.6rem 0 .2rem; font-weight: 600; color: var(--ink); }
 .services .card.clinical { border-top-color: var(--slate-2); }
 .services .card.peer { border-top-color: var(--sage); }
+.section.slate h2 .h-gold { color: var(--hex-ffc65a); }
+.section-more-lg { margin-top: 36px; font-size: clamp(1.2rem, 2.2vw, 1.45rem); }
+.section-more-lg a { font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: .25em; }
