@@ -93,7 +93,7 @@ def home(metrics):
 
 <section class="section paper-2">
   <div class="wrap split">
-    <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"><p class="photo-credit">Image by <a href="https://www.magnific.com/author/magnific" rel="nofollow noopener" target="_blank">magnific</a> on Magnific</p></figure>
+    <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
     <div class="reveal">
       <span class="eyebrow">Who we welcome</span>
       <h2>Our door is open to anyone ready to rebuild.</h2>
@@ -223,7 +223,7 @@ def program():
 
 <section class="section">
   <div class="wrap split reverse">
-    <figure class="media reveal"><img src="/assets/img/peer-conversation.jpg" alt="A man and a woman in relaxed, friendly conversation in armchairs" width="1200" height="1800" loading="lazy" style="object-position:50% 40%"><p class="photo-credit">Image by <a href="https://www.magnific.com/author/magnific" rel="nofollow noopener" target="_blank">magnific</a> on Magnific</p></figure>
+    <figure class="media reveal"><img src="/assets/img/peer-conversation.jpg" alt="A man and a woman in relaxed, friendly conversation in armchairs" width="1200" height="1800" loading="lazy" style="object-position:50% 40%"></figure>
     <div class="reveal">
       <span class="eyebrow">Peer support</span>
       <h2>Walking alongside, not ahead.</h2>

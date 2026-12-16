@@ -242,7 +242,7 @@ def community():
     <span class="eyebrow">Community</span>
     <h1>Good neighbors, <em>by design.</em></h1>
     <p class="lead">A fresh start happens in a community, not apart from one. We want our residence to be a good neighbor, and our residents to feel they belong.</p>
-    <figure class="page-hero-image reveal"><img src="/assets/img/coffee-conversation.jpg" alt="A woman and a man share a laugh over coffee on a sofa at home" width="1800" height="1218" fetchpriority="high" style="object-position:50% 30%"><p class="photo-credit">Image by <a href="https://www.magnific.com/author/magnific" rel="nofollow noopener" target="_blank">magnific</a> on Magnific</p></figure>
+    <figure class="page-hero-image reveal"><img src="/assets/img/coffee-conversation.jpg" alt="A woman and a man share a laugh over coffee on a sofa at home" width="1800" height="1218" fetchpriority="high" style="object-position:50% 30%"></figure>
   </div>
 </section>
 
