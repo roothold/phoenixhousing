@@ -47,6 +47,8 @@ def home(metrics):
       <a class="card reveal" href="/intake?topic=referral"><h3>I want to refer a client</h3><p>For providers, case managers and agencies.</p><span class="card-link">Send a Referral</span></a>
       <a class="card reveal" href="/partnerships"><h3>I want to help</h3><p>Volunteer, Partner with Us<br>Foundations, Businesses, Artists, Advocates</p><span class="card-link">Explore Partnerships</span></a>
     </div>
+    <h2 class="section-title jobs-title reveal">Job opportunities</h2>
+    <a class="card jobs-card reveal" href="/contact?topic=jobs"><h3>I want to be part of Phoenix Housing Group</h3><span class="card-link">Apply Today</span></a>
   </div>
 </section>
 

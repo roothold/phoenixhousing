@@ -152,7 +152,7 @@ def schedule():
 TOPICS = [("self", "Housing or the program for myself"), ("family", "Housing or the program for a family member"),
           ("referral", "Making a referral (agency, case manager, provider)"), ("partnership", "Partnership or property opportunity"),
           ("philanthropy", "Philanthropy or grants (we are not accepting public donations at this time)"),
-          ("volunteer", "Volunteering or offering skills"), ("neighbor", "Neighbor or community question"),
+          ("volunteer", "Volunteering or offering skills"), ("jobs", "Job opportunities: applying to work with us"), ("neighbor", "Neighbor or community question"),
           ("concern", "Resident concern or safeguarding"), ("media", "Media or press"), ("general", "General inquiry")]
 
 
