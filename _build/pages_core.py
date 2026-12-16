@@ -63,11 +63,13 @@ def home(metrics):
     else:
         impact_block = f'''<div class="notice reveal">{INFO}<p><strong>Our first verified impact report is in preparation.</strong> We publish a number only after it has been checked against our own records, with its time period and source shown beside it. Until then, we would rather show you nothing than show you a guess.</p></div>'''
     return f'''
-<section class="hero">
+<section class="hero hero-rise">
   <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <canvas class="hero-embers" aria-hidden="true"></canvas>
   <div class="wrap">
     <span class="eyebrow">North Las Vegas, Nevada</span>
-    <h1>Everyone deserves the opportunity to <em>rise again.</em></h1>
+    <h1 aria-label="Everyone deserves the opportunity to rise again."><span aria-hidden="true"><span class="w" style="--i:0"><span>Everyone</span></span> <span class="w" style="--i:1"><span>deserves</span></span> <span class="w" style="--i:2"><span>the</span></span> <span class="w" style="--i:3"><span>opportunity</span></span> <span class="w" style="--i:4"><span>to</span></span> <em><span class="w" style="--i:6"><span>rise</span></span> <span class="w" style="--i:7"><span>again.</span></span></em></span></h1>
     <p class="lead">Safe, structured housing and peer support for adults rebuilding their lives, whatever brought them here.</p>
     <div class="actions">
       <a class="btn btn-ochre" href="/intake">Start an inquiry {ARROW}</a>

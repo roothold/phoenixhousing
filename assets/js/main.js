@@ -38,6 +38,71 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
+  // Hero embers: a few warm sparks drifting upward after the dawn sequence.
+  (function () {
+    var canvas = document.querySelector('.hero-embers');
+    if (!canvas || !canvas.getContext) { return; }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+    var ctx = canvas.getContext('2d');
+    var hero = canvas.parentNode;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, parts = [], running = false, visible = true, raf = 0, last = 0;
+    var COLORS = ['255,214,140', '246,190,90', '227,163,42', '214,120,60'];
+    function size() {
+      W = hero.clientWidth; H = hero.clientHeight;
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var target = Math.round(Math.min(46, Math.max(16, W / 30)));
+      while (parts.length < target) { parts.push(spawn(true)); }
+      parts.length = target;
+    }
+    function spawn(anywhere) {
+      return {
+        x: W * (0.15 + Math.random() * 0.7) + (Math.random() - 0.5) * W * 0.2,
+        y: anywhere ? H * (0.35 + Math.random() * 0.65) : H + 10 + Math.random() * 40,
+        r: 0.6 + Math.random() * 1.8,
+        vy: 12 + Math.random() * 34,
+        sway: 6 + Math.random() * 18, phase: Math.random() * 6.28, freq: 0.4 + Math.random() * 0.9,
+        life: 0, max: 5 + Math.random() * 7,
+        c: COLORS[(Math.random() * COLORS.length) | 0]
+      };
+    }
+    function frame(t) {
+      if (!running) { return; }
+      var dt = Math.min(0.05, (t - (last || t)) / 1000); last = t;
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        p.life += dt; p.y -= p.vy * dt; p.phase += p.freq * dt;
+        var x = p.x + Math.sin(p.phase) * p.sway;
+        var k = p.life / p.max;
+        var a = (k < 0.15 ? k / 0.15 : 1 - (k - 0.15) / 0.85) * 0.85;
+        if (k >= 1 || p.y < -20) { parts[i] = spawn(false); continue; }
+        var g = ctx.createRadialGradient(x, p.y, 0, x, p.y, p.r * 5);
+        g.addColorStop(0, 'rgba(' + p.c + ',' + a.toFixed(3) + ')');
+        g.addColorStop(0.35, 'rgba(' + p.c + ',' + (a * 0.35).toFixed(3) + ')');
+        g.addColorStop(1, 'rgba(' + p.c + ',0)');
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(x, p.y, p.r * 5, 0, 6.2832); ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function update() {
+      var should = visible && !document.hidden;
+      if (should && !running) { running = true; last = 0; raf = requestAnimationFrame(frame); }
+      if (!should && running) { running = false; cancelAnimationFrame(raf); }
+    }
+    size();
+    window.addEventListener('resize', function () { size(); }, { passive: true });
+    document.addEventListener('visibilitychange', update);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; update(); }).observe(hero);
+    }
+    // Let the dawn sequence lead; embers arrive as "rise again." lands.
+    setTimeout(function () { canvas.classList.add('on'); update(); }, 1600);
+  })();
+
   // Pre-select a contact topic from the URL, e.g. /contact?topic=media
   var params = new URLSearchParams(window.location.search);
   var topicKey = params.get('topic');
