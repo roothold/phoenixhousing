@@ -15,6 +15,7 @@ def hero():
   <div class="hero-media"><img src="/assets/img/sunrise-valley.jpg" alt="" width="1800" height="1286" fetchpriority="high"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <canvas class="hero-embers" aria-hidden="true"></canvas>
+  <img class="hero-mark" src="/assets/img/phoenix-mark-light.svg" alt="" width="760" height="1020" aria-hidden="true">
   <div class="wrap">
     <p class="hero-place"><span>North Las Vegas, Nevada</span></p>
     <h1 aria-label="Your new beginning starts here."><span aria-hidden="true">{headline}</span></h1>

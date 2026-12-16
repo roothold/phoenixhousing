@@ -611,3 +611,20 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 }
 @media (max-width: 639px) { .hero-more, .hero-hope { font-size: 1.62rem; } }
 .checkbox input { width: 24px; height: 24px; margin-top: 0; }
+/* Phone hero: the phoenix fills the open sky above the place line, with a warm glow */
+.hero-mark { display: none; }
+@media (max-width: 899px) {
+  .hero-mark { display: block; height: min(22svh, 190px); width: auto; margin: 0 auto 28px; filter: drop-shadow(0 0 24px rgba(246,190,90,.6)) drop-shadow(0 0 70px rgba(227,120,42,.5)); }
+}
+@media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+  .hero-rise .hero-mark { animation: rise-fade 1.6s cubic-bezier(.16,.8,.24,1) .2s both; }
+}
+@media (max-width: 899px) {
+  .hero-mark { position: absolute; top: 40px; left: 50%; margin: 0; height: 150px; transform: translateX(-50%); z-index: 2; }
+  .hero-more, .hero-hope { font-size: 1.5rem; }
+}
+@media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+  .hero-rise .hero-mark { animation: mark-up 1.6s cubic-bezier(.16,.8,.24,1) .2s both; }
+}
+@media (max-width: 899px) and (max-height: 760px) { .hero-mark { display: none; } }
+@keyframes mark-up { from { opacity: 0; transform: translate(-50%, 22px); } to { opacity: 1; transform: translate(-50%, 0); } }
