@@ -6,7 +6,7 @@ RELEASE_DATE_ISO = "2026-12-16"
 RELEASE_DATE_TEXT = "December 16, 2026"
 RELEASE_SLUG = "/press/phoenix-housing-group-opens-its-doors"
 RELEASE_TITLE = "Phoenix Housing Group Opens Its Doors to Anyone Ready to Rebuild"
-RELEASE_SUB = ("North Las Vegas housing and peer-support organization broadens its focus beyond veterans and launches a new "
+RELEASE_SUB = ("North Las Vegas housing and peer-support organization opens its doors to any adult ready to rebuild and launches a new "
                "website with clearer service information, a verified-only impact framework and new pathways for partners.")
 
 BOILERPLATE = ("Phoenix Housing Group operates The Phoenix Program in North Las Vegas, Nevada. The program provides safe, "
@@ -271,7 +271,7 @@ def community():
 FAQ = [
     ("For people looking for housing", [
         ("Who is The Phoenix Program for?", "Adults who need a safe, stable place to rebuild: people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are about to, veterans and their families, and anyone who feels stuck and is ready for a fresh start. You don't need to have everything figured out."),
-        ("Do I have to be a veteran?", "No. Our work began with a focus on veterans, and veterans remain at the heart of who we serve, but our door is open to any adult ready to rebuild."),
+        ("Do I have to be a veteran?", "No. Veterans are welcome, and our door is open to any adult ready to rebuild."),
         ("How do I get started?", 'Fill in the short <a href="/intake">intake form</a> or <a href="/schedule">request a confidential call</a> at a time that suits you. Reaching out is free and doesn\'t commit you to anything. Our intake team aims to follow up within one business day.'),
         ("Is there a waitlist?", "Availability changes over time. When you reach out, we'll tell you honestly what's open and how long it may take. If we're not the right fit, we'll try to point you toward someone who is."),
         ("What does it cost?", "Costs depend on individual circumstances and the funding available to you. We'll talk it through openly during your first conversation, before you make any decision. Reaching out is always free."),
@@ -408,8 +408,8 @@ def release():
 <section class="section" style="padding-top:clamp(36px,5vw,56px)">
   <div class="wrap">
     <article class="article">
-      <p><span class="dateline">NORTH LAS VEGAS, Nev., <time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time></span>: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that it has broadened its focus from veterans to any adult who needs a safe, stable place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.</p>
-      <p>The Phoenix Program provides safe, structured, substance-free housing and peer support, and helps residents connect with licensed medical, mental health and recovery care in the community. Its work began with a focus on veterans, and veterans remain central to who it serves. The program now welcomes people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are at risk of losing it, and others ready for a fresh start.</p>
+      <p><span class="dateline">NORTH LAS VEGAS, Nev., <time datetime="{RELEASE_DATE_ISO}">{RELEASE_DATE_TEXT}</time></span>: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that the program is open to any adult who needs a safe, stable place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.</p>
+      <p>The Phoenix Program provides safe, structured, substance-free housing and peer support, and helps residents connect with licensed medical, mental health and recovery care in the community. The program welcomes people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are at risk of losing it, veterans, and others ready for a fresh start.</p>
       <p>The organization's guiding statement is: "{STATEMENT}"</p>
       <h2>A five-stage path to independence</h2>
       <p>The Phoenix Program is organized into five stages: Stabilize, Rebuild, Grow, Transition and Thrive. Each resident starts at the stage that fits their situation. As residents build stability and skills, structured support is reduced by about 20% per stage, so the move to independent living happens gradually. Support can also step back up when a resident needs it.</p>

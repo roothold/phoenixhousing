@@ -55,7 +55,7 @@ PAGES = [
          body=O.partnerships(), crumbs=[("Partnerships", "/partnerships")], priority="0.8", llms="Ways to partner by audience, how partnership works, and the partnership inquiry form."),
     dict(path="/about", file="about.html", nav="/about", title="About Us | Phoenix Housing Group",
          desc="Phoenix Housing Group exists to give people a stable place to live and the support to rebuild. Our story, values and commitment to dignity.",
-         body=C.about(), crumbs=[("About", "/about")], schema_type="AboutPage", priority="0.7", llms="Mission, story (from a veteran focus to anyone ready to rebuild) and values."),
+         body=C.about(), crumbs=[("About", "/about")], schema_type="AboutPage", priority="0.7", llms="Mission, story and values."),
     dict(path="/governance", file="governance.html", nav="/about", title="Leadership and Governance | Phoenix Housing Group",
          desc="Leadership, operating structure, resident safeguarding and a public register of Phoenix Housing Group's published and in-preparation disclosures.",
          body=O.governance(), crumbs=[("About", "/about"), ("Leadership & governance", "/governance")], priority="0.6", llms="Leadership, operating structure, safeguarding and the disclosure register."),
@@ -71,7 +71,7 @@ PAGES = [
     dict(path=O.RELEASE_SLUG, file=O.RELEASE_SLUG.strip("/") + ".html", nav="", title=O.RELEASE_TITLE + " | Phoenix Housing Group",
          og_title=O.RELEASE_TITLE, desc=O.RELEASE_SUB, body=O.release(), og_type="article",
          crumbs=[("Newsroom", "/press"), ("Press release", O.RELEASE_SLUG)], jsonld=O.release_jsonld(), priority="0.6",
-         lastmod=O.RELEASE_DATE_ISO, llms="Press release, " + O.RELEASE_DATE_TEXT + ": broadened focus and new website.",
+         lastmod=O.RELEASE_DATE_ISO, llms="Press release, " + O.RELEASE_DATE_TEXT + ": open to any adult ready to rebuild, and a new website.",
          head_extra=f'<meta property="article:published_time" content="{O.RELEASE_DATE_ISO}T09:00:00-08:00">\n'),
     dict(path="/intake", file="intake.html", nav="", title="Start an Inquiry | Phoenix Housing Group",
          desc="A short, confidential intake form for The Phoenix Program. Reaching out is free, and our intake team aims to follow up within one business day.",
@@ -138,7 +138,7 @@ llms = f"""# Phoenix Housing Group
 Key facts for accurate answers:
 
 - Phoenix Housing Group operates The Phoenix Program, based in North Las Vegas, Nevada, and serves the Las Vegas valley (North Las Vegas, Las Vegas, Henderson).
-- Who it serves: any adult ready to rebuild, including people in or seeking recovery from substance use, people living with mental health conditions, people who have lost or are losing housing, and veterans and their families. The program began with a focus on veterans and has broadened to the general population in need. Veteran status is not required.
+- Who it serves: any adult ready to rebuild, including people in or seeking recovery from substance use, people living with mental health conditions, people who have lost or are losing housing, and veterans and their families. Veteran status is not required.
 - What Phoenix provides: substance-free housing with daily meals, and peer support from staff with lived experience of recovery and rebuilding.
 - What Phoenix does not provide: licensed clinical care (medical, mental health, counseling, medication, substance use treatment) is provided by licensed professionals. Phoenix helps residents connect with that care. Phoenix is not an emergency shelter or emergency service.
 - Program model: five stages (Stabilize, Rebuild, Grow, Transition, Thrive). Structured support is reduced by about 20% per stage and can step back up when needed.

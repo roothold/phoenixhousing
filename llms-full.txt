@@ -5,7 +5,7 @@
 Key facts for accurate answers:
 
 - Phoenix Housing Group operates The Phoenix Program, based in North Las Vegas, Nevada, and serves the Las Vegas valley (North Las Vegas, Las Vegas, Henderson).
-- Who it serves: any adult ready to rebuild, including people in or seeking recovery from substance use, people living with mental health conditions, people who have lost or are losing housing, and veterans and their families. The program began with a focus on veterans and has broadened to the general population in need. Veteran status is not required.
+- Who it serves: any adult ready to rebuild, including people in or seeking recovery from substance use, people living with mental health conditions, people who have lost or are losing housing, and veterans and their families. Veteran status is not required.
 - What Phoenix provides: substance-free housing with daily meals, and peer support from staff with lived experience of recovery and rebuilding.
 - What Phoenix does not provide: licensed clinical care (medical, mental health, counseling, medication, substance use treatment) is provided by licensed professionals. Phoenix helps residents connect with that care. Phoenix is not an emergency shelter or emergency service.
 - Program model: five stages (Stabilize, Rebuild, Grow, Transition, Thrive). Structured support is reduced by about 20% per stage and can step back up when needed.
@@ -429,7 +429,7 @@ Everyone deserves the opportunity to rise again.
 
 The name comes from the phoenix, the bird that rises again.
 
-Phoenix Housing Group runs The Phoenix Program in North Las Vegas. Our work began with a focus on veterans, and veterans remain at the heart of who we serve. The need we saw was wider: people in recovery, people living with mental health conditions, people who had lost their housing, and families with nowhere stable to turn.
+Phoenix Housing Group runs The Phoenix Program in North Las Vegas. The need we saw was wide: people in recovery, people living with mental health conditions, people who had lost their housing, veterans, and families with nowhere stable to turn.
 
 So we opened our door to any adult ready to rebuild. We offer a safe place to live, a daily structure, peers who understand, and help reaching the care and resources each person needs.
 
@@ -583,7 +583,7 @@ Adults who need a safe, stable place to rebuild: people in or ready for recovery
 
 ### Do I have to be a veteran?
 
-No. Our work began with a focus on veterans, and veterans remain at the heart of who we serve, but our door is open to any adult ready to rebuild.
+No. Veterans are welcome, and our door is open to any adult ready to rebuild.
 
 ### How do I get started?
 
@@ -687,7 +687,7 @@ Announcements, background for journalists, and our logos.
 - December 16, 2026
 
 ## Phoenix Housing Group Opens Its Doors to Anyone Ready to Rebuild
-North Las Vegas housing and peer-support organization broadens its focus beyond veterans and launches a new website with clearer service information, a verified-only impact framework and new pathways for partners.Read the release
+North Las Vegas housing and peer-support organization opens its doors to any adult ready to rebuild and launches a new website with clearer service information, a verified-only impact framework and new pathways for partners.Read the release
 
 ### Working on a story?
 
@@ -732,11 +732,11 @@ For immediate release
 
 # Phoenix Housing Group Opens Its Doors to Anyone Ready to Rebuild
 
-North Las Vegas housing and peer-support organization broadens its focus beyond veterans and launches a new website with clearer service information, a verified-only impact framework and new pathways for partners.
+North Las Vegas housing and peer-support organization opens its doors to any adult ready to rebuild and launches a new website with clearer service information, a verified-only impact framework and new pathways for partners.
 
-NORTH LAS VEGAS, Nev., December 16, 2026: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that it has broadened its focus from veterans to any adult who needs a safe, stable place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.
+NORTH LAS VEGAS, Nev., December 16, 2026: Phoenix Housing Group, which operates The Phoenix Program in North Las Vegas, today announced that the program is open to any adult who needs a safe, stable place to rebuild their life. The organization also launched a redesigned website at phoenixhousinggroup.com.
 
-The Phoenix Program provides safe, structured, substance-free housing and peer support, and helps residents connect with licensed medical, mental health and recovery care in the community. Its work began with a focus on veterans, and veterans remain central to who it serves. The program now welcomes people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are at risk of losing it, and others ready for a fresh start.
+The Phoenix Program provides safe, structured, substance-free housing and peer support, and helps residents connect with licensed medical, mental health and recovery care in the community. The program welcomes people in or ready for recovery from substance use, people living with mental health conditions, people who have lost their housing or are at risk of losing it, veterans, and others ready for a fresh start.
 
 The organization's guiding statement is: "Everyone deserves the opportunity to rise again."
 

@@ -94,7 +94,7 @@ def home(metrics):
     <figure class="media reveal"><img src="/assets/img/welcome-greeting.jpg" alt="An older man and two women greet each other warmly at a table in a bright, plant-filled room" width="1200" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
     <div class="reveal">
       <h2>Our door is open to anyone ready to rebuild.</h2>
-      <p class="lead">Our work began with a focus on veterans, and veterans remain at the heart of who we serve. Today we welcome any adult who needs a steady place to start again.</p>
+      <p class="lead">We welcome any adult who needs a steady place to start again.</p>
       <ul class="welcome-list">
         <li>People in, or ready for, recovery from substance use</li>
         <li>People living with mental health conditions</li>
@@ -330,7 +330,7 @@ def about():
     <div class="reveal">
       <h2>Why we chose the phoenix.</h2>
       <p class="lead">The name comes from the phoenix, the bird that rises again.</p>
-      <p>Phoenix Housing Group runs The Phoenix Program in North Las Vegas. Our work began with a focus on veterans, and veterans remain at the heart of who we serve. The need we saw was wider: people in recovery, people living with mental health conditions, people who had lost their housing, and families with nowhere stable to turn.</p>
+      <p>Phoenix Housing Group runs The Phoenix Program in North Las Vegas. The need we saw was wide: people in recovery, people living with mental health conditions, people who had lost their housing, veterans, and families with nowhere stable to turn.</p>
       <p>So we opened our door to any adult ready to rebuild. We offer a safe place to live, a daily structure, peers who understand, and help reaching the care and resources each person needs.</p>
     </div>
   </div>
