@@ -97,6 +97,7 @@ Allow: /
 Disallow: /thank-you
 Disallow: /_build/
 Disallow: /docs/
+Disallow: /data/
 
 Sitemap: {L.SITE}/sitemap.xml
 # Plain-language summary for AI assistants: {L.SITE}/llms.txt
