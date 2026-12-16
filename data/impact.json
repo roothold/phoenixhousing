@@ -1,0 +1,50 @@
+{
+  "_readme": "Impact dashboard source. A metric is published ONLY when status is 'verified' and value, period, source, verified_by and verified_on are all filled in. Anything else renders as 'Awaiting verification'. Use figures from Phoenix Housing Group's own operational records only. Never estimate, project or borrow figures. After editing, run: python3 _build/build.py",
+  "last_reviewed": null,
+  "metrics": [
+    {
+      "id": "residents_supported",
+      "label": "Residents supported",
+      "definition": "Unique adults living in Phoenix Housing Group residences during the reporting period.",
+      "value": null, "unit": "", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending",
+      "_internal_note": "The Dec 10, 2026 SOW cites 288 residents as of Dec 7, 2026 (client-provided). Publish only after leadership confirms against the resident roster."
+    },
+    {
+      "id": "meals_served_daily",
+      "label": "Meals provided each day",
+      "definition": "Meals provided to residents per day, plus snacks.",
+      "value": null, "unit": "", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending",
+      "_internal_note": "SOW cites three meals a day plus snacks, 576 lunch and dinner meals daily via Phoenix Services. Confirm before publishing."
+    },
+    {
+      "id": "connected_to_care",
+      "label": "Connected to licensed care",
+      "definition": "Share of residents who attended at least one appointment with a licensed medical, behavioral health or substance use provider during their stay.",
+      "value": null, "unit": "%", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending"
+    },
+    {
+      "id": "stage_progression",
+      "label": "Progressed a program stage",
+      "definition": "Share of residents who moved up at least one of the five Phoenix Program stages during the reporting period.",
+      "value": null, "unit": "%", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending"
+    },
+    {
+      "id": "income_at_exit",
+      "label": "Employment or income at exit",
+      "definition": "Share of residents leaving the program with employment, benefits or another stable income source.",
+      "value": null, "unit": "%", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending"
+    },
+    {
+      "id": "stable_housing_exit",
+      "label": "Moved to stable housing",
+      "definition": "Share of residents leaving the program for independent or other stable housing.",
+      "value": null, "unit": "%", "period": null, "source": null, "verified_by": null, "verified_on": null,
+      "status": "pending"
+    }
+  ]
+}
