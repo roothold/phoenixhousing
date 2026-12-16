@@ -35,8 +35,8 @@ def home(metrics):
         verified = [m for m in metrics if m.get("status") == "verified"]
         impact_block = f'<div class="tiles">{impact_tiles(verified, 3)}</div>'
     else:
-        impact_block = ('<p class="pending-note reveal">Our first figures are being checked now. '
-                        'Until then, we would rather show nothing than a guess.</p>')
+        impact_block = ('<p class="pending-note reveal">We are currently verifying our first set of measured results. '
+                        'Stay tuned for our astonishing results!</p>')
     return hero() + f'''
 <section class="section">
   <div class="wrap">
@@ -96,8 +96,8 @@ def home(metrics):
 <section class="section">
   <div class="wrap split top">
     <div class="reveal">
-      <h2>Measured honestly.</h2>
-      <p class="lead">We publish a figure only after it has been checked against our own records.</p>
+      <h2>Track our impact</h2>
+      <p class="lead">Our measured results will be published in the link below only as our records are verified.</p>
       <p><a href="/impact">What we measure</a></p>
     </div>
     <div class="reveal">{impact_block}</div>
